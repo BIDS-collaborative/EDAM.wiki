@@ -1,7 +1,7 @@
 #Second Meeting
 9/22 9:00am 371 Barrows Hall
 # Introduction
-# Attendees: Daniel, Jonathan, Jorriet, Joseph, Carlo, Nisreen > 
+# Attendees: Daniel, Jonathan, Jorriet, Joseph, Carlo, Nisreen
 # Agenda:
 1. Article Review
 * Campus Digitalisation (Insects) / Citizen Engagement
