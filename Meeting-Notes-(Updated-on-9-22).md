@@ -15,7 +15,7 @@
 * Important drivers of information gap: appeal, distance, funding
 * Funding for publication and open data 
 
-# Action: 
+# Actions: 
 * How to identify missing records
 * Identify communication/community of ecologists
 * Fill in contacts
