@@ -26,4 +26,4 @@ Donald Duck | @donaldduck | sophomore with major in CS / EECS and minor in publi
  Moorea, French Polynesia | http://www.moorea.berkeley.edu/ | Neil Davis
  Friday Harbor, Washington, USA | http://depts.washington.edu/fhl/ | Billie J. Swalla
  Kaua'i(?) or Manoa(?), Hawai'i, USA | https://www.soest.hawaii.edu/soestwp/about/directory/ruth-d-gates/| Ruth D. Gates
- Galápagos Islands, Ecuador | ? | Dan Sherman
+ Galápagos Islands, Ecuador | http://www.galapagos.org/about_us/board-of-directors/ | Dan Sherman
