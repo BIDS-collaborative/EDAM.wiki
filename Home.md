@@ -2,9 +2,11 @@ Welcome to the EDAM wiki!
 
 Please feel free to add pages, make updates and correct stuff. All pages are under version control, so no information is lost!
 
-[[Meeting Notes]]
+[[Meeting Notes]] - where we keep our meetings notes
 
-[[Information List]]
+[[Information List]] - references to related initiatives / literature
+
+[Issues/Action items](../../issues) - where we keep track of our work
 
 
 ###Contributors
@@ -12,11 +14,11 @@ Please feel free to add pages, make updates and correct stuff. All pages are und
  name | github handler | nano-bio 
  --- | --- | ---
 Jorrit Poelen | @jhpoelen | freelance software engineer building open tools for open data 
-Donald Duck | @donaldduck | sophomore with major in CS / EECS 
+Donald Duck | @donaldduck | sophomore with major in CS / EECS and minor in public policy
 ... | ... | ...
 
 
-###Island Ecostations
+###Island Ecostation Candidates
 
  location | institution | contacts
  --- | --- | ---
