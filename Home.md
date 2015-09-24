@@ -6,7 +6,7 @@ Please feel free to add pages, make updates and correct stuff. All pages are und
 
 [[Information List]] - references to related initiatives / literature
 
-[Issues/Action items](../../issues) - where we keep track of our work
+[Issues/Action items](../issues) - where we keep track of our work
 
 
 ###Contributors
