@@ -2,9 +2,9 @@ Welcome to the EDAM wiki!
 
 Please feel free to add pages, make updates and correct stuff. All pages are under version control, so no information is lost!
 
-[[Meeting Notes]] - where we keep our meetings notes
+[[Meeting Minutes]] - a record of our meetings notes
 
-[[Information List]] - references to related initiatives / literature
+[[Resource List]] - references to related initiatives / literature
 
 [Issues/Action items](../issues) - where we keep track of our work
 
@@ -14,6 +14,7 @@ Please feel free to add pages, make updates and correct stuff. All pages are und
  name | github handler | nano-bio 
  --- | --- | ---
 Jorrit Poelen | @jhpoelen | freelance software engineer building open tools for open data 
+Jonathan Wang | @jonathanwang017 | junior studying CS / Stats 
 Donald Duck | @donaldduck | sophomore with major in CS / EECS and minor in public policy
 ... | ... | ...
 
