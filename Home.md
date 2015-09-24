@@ -4,7 +4,7 @@ Please feel free to add pages, make updates and correct stuff. All pages are und
 
 [[Meeting Notes]] - a record of our meetings minutes
 
-[[Reference List]] - references to related initiatives / literature / other resources
+[[Information List]] - references to related initiatives / literature / other resources
 
 [Issues/Action items](../issues) - where we keep track of our work
 
