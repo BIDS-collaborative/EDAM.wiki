@@ -11,7 +11,7 @@ Please feel free to add pages, make updates and correct stuff. All pages are und
 
 ###Contributors
 
- name | github handler | nano-bio 
+ name | github handle | nano-bio 
  --- | --- | ---
 Jorrit Poelen | @jhpoelen | freelance software engineer building open tools for open data 
 Jonathan Wang | @jonathanwang017 | junior studying CS / Stats 
@@ -23,7 +23,7 @@ Donald Duck | @donaldduck | sophomore with major in CS / EECS and minor in publi
 
  location | institution | contacts
  --- | --- | ---
- Moorea, French Polynesia | http://www.moorea.berkeley.edu/ | Neil Davis
- Friday Harbor, Washington, USA | http://depts.washington.edu/fhl/ | Billie J. Swalla
- Kaua'i(?) or Manoa(?), Hawai'i, USA | https://www.soest.hawaii.edu/soestwp/about/directory/ruth-d-gates/| Ruth D. Gates
- Galápagos Islands, Ecuador | http://www.galapagos.org/about_us/board-of-directors/ | Dan Sherman
+ Moorea, French Polynesia | [Richard Gump Research Station](http://www.moorea.berkeley.edu/) | Neil Davis
+ Friday Harbor, Washington, USA | [Friday Harbor Laboratories](http://depts.washington.edu/fhl/) | Billie J. Swalla
+ Kaua'i(?) or Manoa(?), Hawai'i, USA | [University of Hawaii SOEST](https://www.soest.hawaii.edu/soestwp/about/directory/ruth-d-gates/) | Ruth D. Gates
+ Galápagos Islands, Ecuador | [Galapagos Conservancy](http://www.galapagos.org/about_us/board-of-directors/) | Dan Sherman
