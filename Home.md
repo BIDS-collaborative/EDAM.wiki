@@ -16,6 +16,7 @@ Please feel free to add pages, make updates and correct stuff. All pages are und
 Jorrit Poelen | @jhpoelen | freelance software engineer building open tools for open data 
 Jonathan Wang | @jonathanwang017 | junior studying CS / Stats 
 Donald Duck | @donaldduck | sophomore with major in CS / EECS and minor in public policy
+Daniel Kim | @Minsu-Daniel-Kim | junior studying CS / Statistics
 ... | ... | ...
 
 
