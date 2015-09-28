@@ -17,7 +17,7 @@ Jorrit Poelen | @jhpoelen | freelance software engineer building open tools for 
 Jonathan Wang | @jonathanwang017 | junior studying CS / Stats 
 Donald Duck | @donaldduck | sophomore with major in CS / EECS and minor in public policy
 Daniel Kim | @Minsu-Daniel-Kim | junior studying CS / Statistics
-... | ... | ...
+Nisreen Hejab| nhejab | Ph.D student in Biophysics/Structural Biology
 
 
 ###Island Ecostation Candidates
