@@ -18,6 +18,7 @@ Jonathan Wang | @jonathanwang017 | junior studying CS / Stats
 Donald Duck | @donaldduck | sophomore with major in CS / EECS and minor in public policy
 Daniel Kim | @Minsu-Daniel-Kim | junior studying CS / Statistics
 Nisreen Hejab| nhejab | Ph.D student in Biophysics/Structural Biology
+Carlo Liquido | @koalaboy808 | Graduate student in School of Information
 
 
 ###Island Ecostation Candidates
