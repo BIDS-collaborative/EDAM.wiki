@@ -10,5 +10,5 @@ Some suggested meeting rules:
 
 
 ###Links to Notes:
-[[Meeting 2]]
+[[Meeting 2]]  
 [[Meeting 3]]
