@@ -1,4 +1,4 @@
-10/9 1:00pm 
+10/9 1:00pm 356B Barrows Hall 
 ####Attendees: 
 
 ####Agenda:
