@@ -74,9 +74,9 @@ Immediate Actions
 * Prototype
 
 ####Possible Starting Points
-Moorea-Gump Field Research (UCB)
-Kawai - University of Hawaii
-Friday Harbor - Univ of Washington
+Moorea-Gump Field Research (UCB)  
+Kawai - University of Hawaii  
+Friday Harbor - Univ of Washington  
 
 ####Issues
 Read about island biodiversity
