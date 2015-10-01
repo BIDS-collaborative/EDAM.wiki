@@ -38,10 +38,14 @@ Research is cool, and there's a lot to do.
 
 #Second Meeting
 9/22 9:00am 371 Barrows Hall
-# Introduction
-# Attendees: Daniel, Jonathan, Jorriet, Joseph, Carlo, Nisreen
-# Agenda:
-1. Article Review
+####Attendees: 
+Daniel, Jonathan, Jorriet, Joseph, Carlo, Nisreen
+####Agenda:
+1. Intro/Review
+2. Discuss Meyers Article
+3. Decide on actions
+
+####Article:
 * Campus Digitalisation (Insects) / Citizen Engagement
 * GBIF
 * MAP OF LIFE
@@ -53,7 +57,7 @@ Research is cool, and there's a lot to do.
 * Important drivers of information gap: appeal, distance, funding
 * Funding for publication and open data 
 
-# Actions: 
+####Actions: 
 * How to identify missing records
 * Identify communication/community of ecologists
 * Fill in contacts
@@ -63,16 +67,16 @@ Immediate Actions
 * Teams Bios
 * **Draft a proposal for tools **(users, functions, sources, execution)
 
-# EDAM Project
+####EDAM Project
 * **Social methods**-researcher collaboration
 * Completeness as percentage (Identify completeness metrics/model)
 * Occurrence data
 * Prototype
 
-# Possible Starting Points
+####Possible Starting Points
 Moorea-Gump Field Research (UCB)
 Kawai - University of Hawaii
 Friday Harbor - Univ of Washington
 
-# Issues
+####Issues
 **Read about island biodiversity**
