@@ -65,7 +65,7 @@ Daniel, Jonathan, Jorriet, Joseph, Carlo, Nisreen
 Immediate Actions
 * Doodle Poll for meeting 
 * Teams Bios
-* **Draft a proposal for tools **(users, functions, sources, execution)
+* *Draft a proposal for tools* (users, functions, sources, execution)
 
 ####EDAM Project
 * **Social methods**-researcher collaboration
@@ -79,4 +79,4 @@ Kawai - University of Hawaii
 Friday Harbor - Univ of Washington
 
 ####Issues
-**Read about island biodiversity**
+Read about island biodiversity
