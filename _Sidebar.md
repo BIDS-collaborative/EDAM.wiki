@@ -1,1 +1,6 @@
 * [[Home]]
+* [[Information List]]
+* [[Meeting Notes]]
+- [[Notes Template]]
+- [[Meeting 2]]
+- [[Meeting 3]]
