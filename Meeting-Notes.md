@@ -8,4 +8,6 @@ Some suggested meeting rules:
 4. **closing** create draft agenda for next meeting
 5. stick to the agenda, keep it short preferably < 60 min to keep it fresh
 
+
+###Links to Notes:
 [[Meeting 2]]
