@@ -1,4 +1,4 @@
-#Second Meeting
+#Meeting 2
 9/22 9:00am 371 Barrows Hall
 ####Attendees: 
 Daniel, Jonathan, Jorriet, Joseph, Carlo, Nisreen
