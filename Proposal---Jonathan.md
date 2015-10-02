@@ -9,4 +9,4 @@
 * Locate regions with little biodiversity data
 * Select region -> show biodiversity overview and biodiversity summary info (similar regions)
 
-![](file:///Users/jonathanwang/Downloads/edam_wireframe.png)
+![](https://cloud.githubusercontent.com/assets/6858323/10259379/3eb2dbbc-691c-11e5-910f-abb9cc4454e9.png)
