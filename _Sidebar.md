@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Information List]]
 * [[Proposals]]
+  * [[Proposal - Jonathan]]
 * [[Meeting Notes]]
   * [[Notes Template]]
   * [[Meeting 2]]
