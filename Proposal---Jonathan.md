@@ -8,3 +8,5 @@
 * Identify regions with similar biodiversity for research collaboration
 * Locate regions with little biodiversity data
 * Select region -> show biodiversity overview and biodiversity summary info (similar regions)
+
+![](file:///Users/jonathanwang/Downloads/edam_wireframe.png)
