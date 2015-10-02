@@ -1,3 +1,5 @@
+The EDAM tool is intended to be used to show biodiversity completeness and identify regions missing biodiversity data to encourage research collaboration. To do this, researchers can view biodiversity by region, seeing what data is available, and find regions with similar biodiversity.
+
 ###Use Case - Scientist
 * Check biodiversity completeness in a region
 * Identify comparable regions, etc.
