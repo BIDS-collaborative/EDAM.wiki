@@ -10,4 +10,4 @@
 * Select region -> show biodiversity overview and biodiversity summary info (similar regions)
 
 ###Proposal Wireframe
-![](https://cloud.githubusercontent.com/assets/6858323/10259379/3eb2dbbc-691c-11e5-910f-abb9cc4454e9.png)
+![](https://cloud.githubusercontent.com/assets/6858323/10259400/77dfd714-691c-11e5-833c-965ab1d9da9e.png)
