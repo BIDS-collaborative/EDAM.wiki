@@ -24,7 +24,7 @@ Carlo Liquido | @koalaboy808 | Graduate student in School of Information
 
  location | institution | contacts
  --- | --- | ---
- Moorea, French Polynesia | [Richard Gump Research Station](http://www.moorea.berkeley.edu/) | Neil Davis
+ Moorea, French Polynesia | [Richard Gump Research Station](http://www.moorea.berkeley.edu/) | Neil Davies
  Friday Harbor, Washington, USA | [Friday Harbor Laboratories](http://depts.washington.edu/fhl/) | Billie J. Swalla
  Kaua'i(?) or Manoa(?), Hawai'i, USA | [University of Hawaii SOEST](https://www.soest.hawaii.edu/soestwp/about/directory/ruth-d-gates/) | Ruth D. Gates
  Galápagos Islands, Ecuador | [Galapagos Conservancy](http://www.galapagos.org/about_us/board-of-directors/) | Dan Sherman
