@@ -3,8 +3,8 @@
 
 ####Agenda:
 1. Growing Interest?
-2. Review
-3. Discuss Island Biodiversity
+2. Review Issues
+3. Discuss Island Biodiversity by MacArthur and Wilson (1967)
 4. Review Proposals
 5. Consolidate Proposal
 
