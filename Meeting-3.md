@@ -13,16 +13,23 @@
 
 ####Agenda:
 1. Growing Interest?
-* 
+
 2. Big Ideas/Oct 15 Seminar
+
 * Oct 15 presentation at Hacking Measurement
 * Nov 12 3-page proposal for Big Ideas
 * going forward with Big Ideas as a way to frame our idea
+
 3. Review Issues
+
 * each new member add your bio
+
 4. Discuss Island Biodiversity by MacArthur and Wilson (1967)
+
 * Insular Biogeography good summary of key points (https://en.wikipedia.org/wiki/Insular_biogeography)
+
 5. Review/Discuss Proposals
+
 * which subset of species are we looking at? birds (well documented though migration an issue?)?
 * need to normalize across different attributes of islands (very complicated problem not able to solve in 2 months)
 * how to find open data, dark data, and missing data
