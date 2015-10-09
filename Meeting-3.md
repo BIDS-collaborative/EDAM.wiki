@@ -33,6 +33,8 @@ Nisreen, Jonathan, Carlo, Jong-kai, Tong, Vedant
 * add social context
 * look at **birds** in particular
 
+https://cloud.githubusercontent.com/assets/6858323/10406766/b81b03d2-6e97-11e5-978d-4e40e74c9fd8.jpg
+
 ####Notes
 * Not Berkeley time!
 * share knowledge and collaborate; build tool that allow you to see difference between what we think we know about a certain island and what is actually available; few different islands with people associated with those islands (not just specific to one); idea to have consumer report on how complete is the species list (check list) of a certain island; progress bar for completeness on "open data", "dark data", "missing data"
