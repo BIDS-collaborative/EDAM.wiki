@@ -19,7 +19,7 @@ Location, climate, geography, similar regions etc
 
 ####Biodiversity Completion
 Estimate total biodiversity and display percentage of open/locked/missing data  
-Give breakdown by family(?)
+Give breakdown by genus/family(?)
 
 ####Biodiversity Summary
 Research history, findings  
