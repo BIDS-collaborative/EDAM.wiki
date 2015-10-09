@@ -1,15 +1,15 @@
 10/9 1:00pm 356B Barrows Hall 
-####Attendees: 
+####Attendees
 Nisreen, Jonathan, Carlo, Jong-kai, Tong, Vedant
 
-####Agenda:
+####Agenda
 1. Growing Interest?
 2. Big Ideas/Oct 15 Seminar
 3. Review Issues
 4. Discuss Island Biodiversity by MacArthur and Wilson (1967)
 5. Review/Discuss Proposals
 
-####Review:
+####Review
 * more social problem than being limited by technology
 * person before algorithm
 * add nano-bios
@@ -23,7 +23,7 @@ Nisreen, Jonathan, Carlo, Jong-kai, Tong, Vedant
 * Insular Biogeography good summary of key points (https://en.wikipedia.org/wiki/Insular_biogeography)
 * Factors affecting biodiversity: island size, age, etc
 
-####Proposals:
+####Proposals
 * which subset of species are we looking at? birds (well documented though migration an issue?)?
 * need to normalize across different attributes of islands (very complicated problem not able to solve in 2 months)
 * just compare biodiversity among islands
@@ -32,14 +32,14 @@ Nisreen, Jonathan, Carlo, Jong-kai, Tong, Vedant
 * github pages website and javascript, and static data to begin with
 * add social context
 
-####Notes: 
+####Notes
 * Not Berkeley time!
 * share knowledge and collaborate; build tool that sllow you to see difference between what we think we know about a certain island and what is actualy available; few different islands with people associated with those islands (not just specific to one); idea to have consumer report on how complete is the species list (check list) of a certain island; progress bar for completeness on "open data", "dark data", "missing data"
 * tools for "open data" (not easy but it's there called effechecka.org)
 * "dark data" contacting appropriate scientists/researchers
 * "missing data" on island biogeography (won't change until extinction) -- function that allows us to estimate number of species (look at parameters being area, climate, etc... to predict missing data)
 
-####Actions: 
+####Actions
 * Big Ideas Nov. 12 (Nisreen)
 * Oct 15 seminar presentation (Jong-kai)
 * Think of ideas for proposals
