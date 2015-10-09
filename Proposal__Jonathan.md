@@ -18,9 +18,9 @@ The EDAM tool is intended to be used to show biodiversity completeness and ident
 Location, climate, geography, similar regions etc
 
 ####Biodiversity Completion
-Estimate total biodiversity and display percentage of open/locked/missing data 
+Estimate total biodiversity and display percentage of open/locked/missing data  
 Give breakdown by family(?)
 
 ####Biodiversity Summary
-Research history, findings 
+Research history, findings  
 Regions with similar biodiversity (species, etc)
