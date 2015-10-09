@@ -1,5 +1,5 @@
 <Time, Location>
-####Attendees: 
+####Attendees
 
 ####Agenda
 
