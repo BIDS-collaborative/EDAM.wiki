@@ -1,7 +1,7 @@
 10/9 1:00pm 356B Barrows Hall 
 ####Attendees: 
 1. Nisreen
-2. Johnathon
+2. Jonathan
 3. Carlo
 4. Jong-kai
 5. Tong
