@@ -19,12 +19,15 @@
 * Oct 15 presentation at Hacking Measurement
 * Nov 12 3-page proposal for Big Ideas
 * going forward with Big Ideas as a way to frame our idea
+
 3. Review Issues
 
 * each new member add your bio
+
 4. Discuss Island Biodiversity by MacArthur and Wilson (1967)
 
 * Insular Biogeography good summary of key points (https://en.wikipedia.org/wiki/Insular_biogeography)
+
 5. Review/Discuss Proposals
 
 * which subset of species are we looking at? birds (well documented though migration an issue?)?
@@ -37,9 +40,11 @@
 ####Actions: 
 * Big Ideas Nov. 12
 * Seminar Oct 15 presentation
+* Each member think of what you can focus on 
 
 ####Issues: 
 * need to do reading on island biogeography to scope our domain
+
 
 ####Notes: 
 * Not Berkeley time!
