@@ -40,11 +40,12 @@ Nisreen, Jonathan, Carlo, Jong-kai, Tong, Vedant
 * "missing data" on island biogeography (won't change until extinction) -- function that allows us to estimate number of species (look at parameters being area, climate, etc... to predict missing data)
 
 ####Actions: 
-* Big Ideas Nov. 12
-* Seminar Oct 15 presentation
-* Each member think of what you can focus on 
-
-####Issues: 
-* need to do reading on island biogeography to scope our domain
-
-
+* Big Ideas Nov. 12 (Nisreen)
+* Oct 15 seminar presentation (Jong-kai)
+* Think of ideas for proposals
+* Read about island biogeography
+* Look into Leaflet js for maps (Carlo/Tong)
+* Gather open data for islands (Vedant)
+* Graph/estimate completeness for islands (Nisreen)
+* Set up page and comparison table (Jonathan)
+* Define 100% completeness
