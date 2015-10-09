@@ -25,9 +25,9 @@ Daniel, Jonathan, Jorriet, Joseph, Carlo, Nisreen
 * Prototype
 
 ####Possible Starting Points
-Moorea-Gump Field Research (UCB)  
-Kawai - University of Hawaii  
-Friday Harbor - Univ of Washington  
+* Moorea-Gump Field Research (UCB)  
+* Kawai - University of Hawaii  
+* Friday Harbor - Univ of Washington  
 
 ####Actions
 * How to identify missing records
