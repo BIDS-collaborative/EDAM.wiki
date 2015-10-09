@@ -34,8 +34,7 @@ Daniel, Jonathan, Jorriet, Joseph, Carlo, Nisreen
 * Identify communication/community of ecologists
 * Fill in contacts
 * Read about island biodiversity
-Immediate Actions
 * Doodle Poll for meeting 
 * Teams Bios
-* *Draft a proposal for tools* (users, functions, sources, execution)
+* Draft a proposal for tools (users, functions, sources, execution)
 * Read about island biodiversity
