@@ -1,4 +1,4 @@
-10/9 1:00pm 356B Barrows Hall 
+10/9 1:00-2:20pm 356B Barrows Hall 
 ####Attendees
 Nisreen, Jonathan, Carlo, Jong-kai, Tong, Vedant, Jorrit
 
