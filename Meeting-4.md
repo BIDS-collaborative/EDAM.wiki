@@ -14,19 +14,19 @@ Time and Location TBD
 6. Evaluate Communication/Work Distribution
 
 ####Review
-*
+* 
 
 ####Island Comparison
-*
+* 
 
 ####Species/Area Graph
-*
+* 
 
 ####Island Biogeography
-*
+* 
 
 ####Notes
 * 
 
 ####Actions
-*
+* 
