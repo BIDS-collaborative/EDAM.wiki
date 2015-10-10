@@ -1,6 +1,6 @@
 10/9 1:00-2:20pm 356B Barrows Hall 
 ####Attendees
-Nisreen, Jonathan, Carlo, Jong-kai, Tong, Vedant, Jorrit
+Nisreen, Jonathan, Carlo, Jong-kai, Tong, Vedant, Jorrit, Dav (part)
 
 ####Agenda
 1. Growing Interest?
