@@ -18,7 +18,7 @@ Jonathan Wang | @jonathanwang017 | junior studying CS / Stats
 Nisreen Hejab| @nhejab | Ph.D student in Biophysics/Structural Biology
 Carlo Liquido | @koalaboy808 | Graduate student in School of Information
 Vedant Saran | @vedants | Freshman studying EE/CS
-
+Jong-kai Yang | @GitOnion | Graduate student at School of Information
 
 ###Island Ecostation Candidates
 
