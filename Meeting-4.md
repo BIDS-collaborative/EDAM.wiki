@@ -14,7 +14,11 @@ Time and Location TBD
 * 
 
 ####Outcome/Feedback from Oct 15 Presentation
-*
+* Feedback: 
+1. We have to think about what to build our site on.
+2. Maybe explore other funding opportunity.
+3. Need to answer "how to promote scientists' sharing"
+
 
 ####Island Comparison
 * 
