@@ -1,4 +1,4 @@
-Time and Location TBD
+10/23 1pm Location TBD
 ####Attendees
 
 
