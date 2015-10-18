@@ -12,7 +12,7 @@ The EDAM tool is intended to be used to show biodiversity completeness and ident
 * Select region -> show biodiversity completeness overview and biodiversity summary info (including similar regions)
 
 ###Proposal Wireframe
-![](https://cloud.githubusercontent.com/assets/6858323/10259400/77dfd714-691c-11e5-833c-965ab1d9da9e.png)
+![](https://github.com/BIDS-collaborative/EDAM/blob/master/wiki_resources/proposal_wireframe.png)
 
 ####Region Summary
 Location, climate, geography, similar regions etc
