@@ -33,7 +33,7 @@ Nisreen, Jonathan, Carlo, Jong-kai, Tong, Vedant, Jorrit, Dav (part)
 * add social context
 * look at **birds** in particular
 
-![](https://cloud.githubusercontent.com/assets/6858323/10406766/b81b03d2-6e97-11e5-978d-4e40e74c9fd8.jpg)
+![](https://github.com/BIDS-collaborative/EDAM/blob/master/wiki_resources/site_wireframe.jpg)
 
 ####Notes
 * Not Berkeley time!
