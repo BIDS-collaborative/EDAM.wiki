@@ -18,7 +18,7 @@
 1. We have to think about what to build our site on.
 2. Maybe explore other funding opportunity.
 3. Need to answer "how to promote scientists' sharing"
-* link to powerpoint: https://github.com/BIDS-collaborative/EDAM/blob/master/wiki_resources/EDAM-Presentation1.pdf
+* link to [powerpoint](https://github.com/BIDS-collaborative/EDAM/blob/master/wiki_resources/EDAM-Presentation1.pdf)
 
 ####Island Comparison
 * 
