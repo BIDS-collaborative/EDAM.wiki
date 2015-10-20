@@ -1,4 +1,4 @@
-10/23 1pm Location TBD
+10/23 1pm BIDS
 ####Attendees
 
 
