@@ -1,6 +1,6 @@
-10/23 1pm BIDS
+10/23 1:00-2:20pm BIDS
 ####Attendees
-
+Jonathan, Jong-Kai, Vedant, Tong
 
 ####Agenda
 1. Review Issues
