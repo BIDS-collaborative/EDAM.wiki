@@ -1,1 +1,1 @@
-<Summarize Completeness Metric Discussion>
+Summarize Completeness Metric Discussion
