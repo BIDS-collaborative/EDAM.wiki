@@ -1,6 +1,6 @@
 10/23 1:00-2:20pm BIDS
 ####Attendees
-Jonathan, Jong-Kai, Vedant, Tong
+Jonathan, Jong-Kai, Vedant, Tong, Jorrit
 
 ####Agenda
 1. Review Issues
@@ -10,8 +10,6 @@ Jonathan, Jong-Kai, Vedant, Tong
 5. Discuss Island Biogeography Factors
 6. Evaluate Communication/Work Distribution
 
-####Review
-* 
 
 ####Outcome/Feedback from Oct 15 Presentation
 * Feedback: 
@@ -19,18 +17,20 @@ Jonathan, Jong-Kai, Vedant, Tong
   * Maybe explore other funding opportunity.
   * Need to answer "how to promote scientists' sharing"
 * link to [powerpoint](https://github.com/BIDS-collaborative/EDAM/blob/master/wiki_resources/EDAM-Presentation1.pdf) and [slideshare](http://www.slideshare.net/jong-kai/edam-intro)
+* define how site will lead to collaboration
+  * pertinent information
+  * ranking islands by completeness <-> funding
+  * common species
 
 ####Island Comparison
-* 
-
-####Species/Area Graph
-* 
-
-####Island Biogeography
-* 
-
-####Notes
-* 
+* function of size and distance
+* multiple islands are represented as 1 island system
+* completeness data based on GBIF and 'experts'
 
 ####Actions
-* 
+* Progress on proposal
+* Define use cases (funding providers) and answer questions/address features 
+* Find common species, features to encourage collaboration
+* Identify what to present (Vedant/Jong-kai)
+* How to present data on map (Tong/Carlos)
+* Integrate into page for presentation (Jonathan)
