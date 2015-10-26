@@ -1,4 +1,4 @@
-Big Idea proposal 
+Big Ideas Proposal 
 
 FORMATTING:
 
@@ -6,20 +6,20 @@ TITLE: Ecostations Data Access Monitor (EDAM)
 
 Proposal elements 
 
-300 words Project Summary: Summary of your idea and its intended impact, explain to the judges what will be achieved by the project
+* 300 words Project Summary: Summary of your idea and its intended impact, explain to the judges what will be achieved by the project
 
-50 words Summary: Our elevator pitch
+* 50 words Summary: Our elevator pitch
   
-Needs Statement: Collect background data on the need to be addressed so that your arguments are well-documented through: 
-Research/statistics on the problem
-Research/statistics about the community you wish to serve 
-Research what has been done in the past to address this problem and where those solutions fell short
-Time line: Describes when the specific activities that will take place to achieve the objects.  You want to show the judges that you can accomplish your project in a reasonable amount of time, but don’t promise more than your team can realistically do.
+* Needs Statement: Collect background data on the need to be addressed so that your arguments are well-documented through: 
+  * Research/statistics on the problem
+  * Research/statistics about the community you wish to serve 
+  * Research what has been done in the past to address this problem and where those solutions fell short
+  * Time line: Describes when the specific activities that will take place to achieve the objects.  You want to show the judges that you can accomplish your project in a reasonable amount of time, but don’t promise more than your team can realistically do.
 
-Team Bios: ½ page 
-Convince judges that your team has the capabilities to do what you say you'll do. Note relevant accomplishments, training, and areas of expertise
+* Team Bios: ½ page 
+  * Convince judges that your team has the capabilities to do what you say you'll do. Note relevant accomplishments, training, and areas of expertise
 
-Preliminary Budget: Sketch out the broad outlines of the budget, use budget template (on website)
+* Preliminary Budget: Sketch out the broad outlines of the budget, use budget template (on website)
 
 
 
@@ -42,10 +42,10 @@ Goal/times lines:
 
 Given the availability of relevant ecolological data and the limited scope of needed data processing capabilities, a first prototype of EDAM Phase I is would focus on 4 Islands as test ecosystems.  We have initiated collaborations with scientists on each of these Islands. The Islands and our contacts there are bellow:
 
---Moorea,French Polynesia(Richard GumpResearchStation)
---Friday Harbor, Washington, USA (Friday HarborLaboratories)
---Kaua'i ,Hawai'i, USA (University of Hawaii SOEST)
---Galápagos Islands,Ecuador (Galapagos Conservancy)
+* Moorea,French Polynesia(Richard GumpResearchStation)
+* Friday Harbor, Washington, USA (Friday HarborLaboratories)
+* Kaua'i ,Hawai'i, USA (University of Hawaii SOEST)
+* Galápagos Islands,Ecuador (Galapagos Conservancy)
 
 Phase I aims 
 1. (scope) define/identify spatial and taxonomic ranges for ecostations
@@ -77,10 +77,10 @@ Preliminary Budget
 
 
 References
-1. Meyer, C. et al., 2015. Global priorities for an effective information basis of biodiversity distributions. Nat Comms, 6, p.8221
-2. Butchart, S. H. M.et al.Global biodiversity: indicators of recent declines.Science328,1164–1168(2010).
-3. Boitani, L.et al.What spatial data do we need to develop global mammal conservation strategies?Philos. Trans. R. Soc. Lond. B. Biol. Sci366, 2623–2632(2011).
-4. Global Biodiversity Information Facility (GBIF,http://gbif.org)
-5. Matthews, T.J. et al., 2014. Thresholds and the species-area relationship: a synthetic analysis of habitat island datasets K. C. Burns, ed. J. Biogeogr., 41(5), pp.1018–1028.
+1. Meyer, C. et al., 2015. Global priorities for an effective information basis of biodiversity distributions. Nat Comms, 6, p.8221  
+2. Butchart, S. H. M.et al.Global biodiversity: indicators of recent declines.Science328,1164–1168(2010).  
+3. Boitani, L.et al.What spatial data do we need to develop global mammal conservation strategies?Philos. Trans. R. Soc. Lond. B. Biol. Sci366, 2623–2632(2011).  
+4. Global Biodiversity Information Facility (GBIF,http://gbif.org)  
+5. Matthews, T.J. et al., 2014. Thresholds and the species-area relationship: a synthetic analysis of habitat island datasets K. C. Burns, ed. J. Biogeogr., 41(5), pp.1018–1028.  
 6. The Theory of Island Biogeography by Robert H. MacArthur & Edward O. Wilson
 
