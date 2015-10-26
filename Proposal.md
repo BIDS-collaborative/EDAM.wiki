@@ -47,40 +47,40 @@ Given the availability of relevant ecolological data and the limited scope of ne
 * Kaua'i ,Hawai'i, USA (University of Hawaii SOEST)
 * Galápagos Islands,Ecuador (Galapagos Conservancy)
 
-Phase I aims 
-1. (scope) define/identify spatial and taxonomic ranges for ecostations
-2. (data) generate/retrieve spatio-taxonomic species checklist at scale and on- demand (e.g.https://github.com/jhpoelen/effechecka, Map of Life mol.org)
-3. (data) construct local biotic interaction webs based on species interaction data and spatially explicit checklist: occurrence + interaction = local biotic interaction web estimate.
-4. (model, analysis) develop/adopt similarity measures for checklists and biotic interaction webs
-5. (model, analysis) develop/adopt completeness measures for checklists and biotic interaction webs
-6. (share) create a web-accessible visualization to make results (and associated data sources) easy to access.
+Phase I aims  
+1. (scope) define/identify spatial and taxonomic ranges for ecostations  
+2. (data) generate/retrieve spatio-taxonomic species checklist at scale and on- demand (e.g.https://github.com/jhpoelen/effechecka, Map of Life mol.org)  
+3. (data) construct local biotic interaction webs based on species interaction data and spatially explicit checklist: occurrence + interaction = local biotic interaction web estimate.  
+4. (model, analysis) develop/adopt similarity measures for checklists and biotic interaction webs  
+5. (model, analysis) develop/adopt completeness measures for checklists and biotic interaction webs  
+6. (share) create a web-accessible visualization to make results (and associated data sources) easy to access.  
 
 
 
-Team Bios
-Jorrit Poelen 
+Team Bios:
+* Jorrit Poelen 
 
-Jonathan Wang
+* Jonathan Wang
 
-Nisreen Hejab
+* Nisreen Hejab
 
-Carlo Liquido
+* Carlo Liquido
 
-Vedant Saran
+* Vedant Saran
 
-Jong-kai Yang
+* Jong-kai Yang
 
-Tong Zhang
+* Tong Zhang
 
 
 Preliminary Budget 
 
 
 References
-1. Meyer, C. et al., 2015. Global priorities for an effective information basis of biodiversity distributions. Nat Comms, 6, p.8221  
-2. Butchart, S. H. M.et al.Global biodiversity: indicators of recent declines.Science328,1164–1168(2010).  
-3. Boitani, L.et al.What spatial data do we need to develop global mammal conservation strategies?Philos. Trans. R. Soc. Lond. B. Biol. Sci366, 2623–2632(2011).  
-4. Global Biodiversity Information Facility (GBIF,http://gbif.org)  
-5. Matthews, T.J. et al., 2014. Thresholds and the species-area relationship: a synthetic analysis of habitat island datasets K. C. Burns, ed. J. Biogeogr., 41(5), pp.1018–1028.  
-6. The Theory of Island Biogeography by Robert H. MacArthur & Edward O. Wilson
+* Meyer, C. et al., 2015. Global priorities for an effective information basis of biodiversity distributions. Nat Comms, 6, p.8221  
+* Butchart, S. H. M.et al.Global biodiversity: indicators of recent declines.Science328,1164–1168(2010).  
+* Boitani, L.et al.What spatial data do we need to develop global mammal conservation strategies?Philos. Trans. R. Soc. Lond. B. Biol. Sci366, 2623–2632(2011).  
+* Global Biodiversity Information Facility (GBIF,http://gbif.org)  
+* Matthews, T.J. et al., 2014. Thresholds and the species-area relationship: a synthetic analysis of habitat island datasets K. C. Burns, ed. J. Biogeogr., 41(5), pp.1018–1028.  
+* The Theory of Island Biogeography by Robert H. MacArthur & Edward O. Wilson
 
