@@ -1,11 +1,12 @@
-## Completeness Metric in Meyers paper: 
+### Completeness Metric in Meyers paper: 
 
 Completeness is defined as the ratio of expert-predicted species richness documented by GBIF records to total expert-predicted species. 
 
-*Records* : Taken from GBIF and cleansed for taxonomic validation ( must be an actual bird) and geographical validation ( must actually belong to that area; no zoos etc.). Point data is plotted onto world map and divided into regions of varying granularity, the smallest being 110 sq. km. 
+*Records* : Taken from GBIF and cleansed for taxonomic validation ( must be an actual bird) and geographical validation ( must actually belong to that area; no zoos etc.). Point data is plotted onto world map and divided into regions of varying granularity, the smallest being 110 sq. km.
+
 *Expert-predicted richness*: Still unknown how they calculated. 
 
-### Issues in using this metric: 
+##### Issues in using this metric: 
 *Issue 1* : Cant validate the accuracy of their data since the experts are unknown. 
 *Resolution*: Assume that since it’s published in a large journal, it’s accurate enough, at least for a first iteration.
 *Alternate Solution*: Can we mine GBIF's dataset ourselves and determine at least that part of the ratio? 
