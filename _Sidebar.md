@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Information List]]
-* [[Proposals]]
+* [[Proposal]]
   * [[Researcher Use Cases]]
   * [[Completeness Metric]]
 * [[Meeting Notes]]
