@@ -2,7 +2,7 @@
 * [[Information List]]
 * [[Proposal]]
   * [[Researcher Use Cases]]
-  * [[Funder Use Case]]
+  * [[Funder Use Cases]]
   * [[Completeness Metric]]
 * [[Meeting Notes]]
   * [[Notes Template]]
