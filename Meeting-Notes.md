@@ -13,5 +13,5 @@ Some suggested meeting rules:
 [[Meeting 2]]  
 [[Meeting 3]]  
 [[Meeting 4]]  
-[[Seminar 15 Oct]]    
+[[Seminar 29 Oct]]    
 [[Meeting 5]]
