@@ -1,4 +1,4 @@
-11/6 10:00-11:00am Location TBD
+11/6 10:00-11:00am 371 Barrows Hall
 ####Attendees
 
 
