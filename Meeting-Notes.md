@@ -11,5 +11,7 @@ Some suggested meeting rules:
 
 ###Links to Notes:
 [[Meeting 2]]  
-[[Meeting 3]]
-[[Meeting 4]]
+[[Meeting 3]]  
+[[Meeting 4]]  
+[[Seminar 15 Oct]]    
+[[Meeting 5]]
