@@ -23,22 +23,21 @@ Proposal elements
 
 -----------------------------
 
-Draft #1 
-Ecostations Data Access Monitor (EDAM)
+###Draft #1 - Ecostations Data Access Monitor (EDAM)
 
-Project Summary and Needs Statement 
+####Project Summary
 
 As large biodiversity collections and environmental data are accessible online, global research communities have an unprecedented access to datasets. Now that methods are within reach that allow to combine and process biodiversity data at global scales, institutions can start to re-examine existing data to coordinate data collection efforts, evolve data sharing strategies and discover methods to efficiently sustain ecosystems. A first step toward integrating the data is to provide a side-by-side comparison of existing data associated with active  ecostation communities to stimulate knowledge sharing and collaboration.
 
 Ecostation biodiversity data summaries are derived from openly available biodiversity data repositories (e.g. GBIF, iDigBio, GloBI). Initially only species lists and associated food webs are compiled for participating ecostations using automated data processing algorithms. For each ecostation, the completeness of the lists and webs are estimated. Also, the similarity of the lists and webs are calculated across the spatially separated island ecosystems to highlight ecological likeness. By providing EDAM, spatially and institutionally disjointed projects now have a data- driven method to see how much ecological data is available for specific spatio- taxonomic spaces. We hope that comparing available ecological data across ecostations will help stimulate collaboration between scientists, technologists, educators, local governments and research foundations to help better understand and sustain ecosystems around us.
 
 
-Needs Statement:  
+####Needs Statement:  
 
 Information on species distribution in space is essential for effective management of biodiversity and ecosystems and in addressing ecological and evolutionary questions. Recent studies have shown that gaps in digital accessible information (DAI) on species distributions hinders the efforts of ecosystem and biodiversity services to protect and conserve endangered species.(1). Outside a few regions, DAI on point occurrences provides a very limited and biased inventories of species . Achieving international targets on biodiversity knowledge requires that information gaps to be identified. Multi model inference shows that completeness is limited by distance to researchers, locally available research funding and the ability  and willingness to participate in data sharing networks. The EDAM project aims at building a platform that compresses data  which enables data sharing to enable a wholesome, side by side data comparison of ecosystems. These aims would be achieved by automating data processing algorithms to compile species lists and associated  food webs for participating ecostations, estimating the completeness of the lists and webs, calculating similarity of the lists and webs and creating a web accessible visualization tool that allows comparison. 
 
 
-Goal/times lines: 
+####Goal/times lines: 
 
 Given the availability of relevant ecolological data and the limited scope of needed data processing capabilities, a first prototype of EDAM Phase I is would focus on 4 Islands as test ecosystems.  We have initiated collaborations with scientists on each of these Islands. The Islands and our contacts there are bellow:
 
@@ -47,7 +46,7 @@ Given the availability of relevant ecolological data and the limited scope of ne
 * Kaua'i ,Hawai'i, USA (University of Hawaii SOEST)
 * Galápagos Islands,Ecuador (Galapagos Conservancy)
 
-Phase I aims  
+####Phase I aims  
 1. (scope) define/identify spatial and taxonomic ranges for ecostations  
 2. (data) generate/retrieve spatio-taxonomic species checklist at scale and on- demand (e.g.https://github.com/jhpoelen/effechecka, Map of Life mol.org)  
 3. (data) construct local biotic interaction webs based on species interaction data and spatially explicit checklist: occurrence + interaction = local biotic interaction web estimate.  
@@ -57,7 +56,7 @@ Phase I aims
 
 
 
-Team Bios:
+####Team Bios:
 * Jorrit Poelen 
 
 * Jonathan Wang
@@ -73,10 +72,10 @@ Team Bios:
 * Tong Zhang
 
 
-Preliminary Budget 
+####Preliminary Budget 
 
 
-References
+####References
 * Meyer, C. et al., 2015. Global priorities for an effective information basis of biodiversity distributions. Nat Comms, 6, p.8221  
 * Butchart, S. H. M.et al.Global biodiversity: indicators of recent declines.Science328,1164–1168(2010).  
 * Boitani, L.et al.What spatial data do we need to develop global mammal conservation strategies?Philos. Trans. R. Soc. Lond. B. Biol. Sci366, 2623–2632(2011).  
