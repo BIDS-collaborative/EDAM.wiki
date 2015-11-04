@@ -21,7 +21,7 @@ Proposal elements
 
 * Preliminary Budget: Sketch out the broad outlines of the budget, use budget template (on website)
 
-
+-----------------------------
 
 Draft #1 
 Ecostations Data Access Monitor (EDAM)
