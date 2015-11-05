@@ -47,11 +47,11 @@ Given the availability of relevant ecolological data and the limited scope of ne
 * Galápagos Islands,Ecuador (Galapagos Conservancy)
 
 Listed below are the aims for Phase I:  
-1. define/identify sample regions and organisms  
-2. generate/retrieve spatio-taxonomic species checklist at scale and on-demand (e.g.https://github.com/jhpoelen/effechecka, Map of Life mol.org)   
-3. define completeness measures and estimate completeness of organisms  
-4. develop/adopt similarity measures for checklists  
-5. create a web-accessible visualization to make results (and associated data sources) easy to access  
+* define/identify sample regions and organisms  
+* retrieve spatio-taxonomic species checklist at scale and on-demand (e.g. [effechecka](https://github.com/jhpoelen/effechecka), [Map of Life](mol.org))   
+* define completeness measures and estimate completeness of organisms  
+* develop/adopt similarity measures for checklists  
+* create a web-accessible visualization to make results (and associated data sources) easy to access  
 
 
 ####Timeline
