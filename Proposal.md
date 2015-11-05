@@ -47,17 +47,16 @@ Given the availability of relevant ecolological data and the limited scope of ne
 * Galápagos Islands,Ecuador (Galapagos Conservancy)
 
 Listed below are the aims for Phase I:
-1. (scope) define/identify spatial and taxonomic ranges for ecostations  
-2. (data) generate/retrieve spatio-taxonomic species checklist at scale and on-demand (e.g.https://github.com/jhpoelen/effechecka, Map of Life mol.org)  
-3. (data) construct local biotic interaction webs based on species interaction data and spatially explicit checklist: occurrence + interaction = local biotic interaction web estimate.  
-4. (model, analysis) develop/adopt similarity measures for checklists and biotic interaction webs  
-5. (model, analysis) develop/adopt completeness measures for checklists and biotic interaction webs  
-6. (share) create a web-accessible visualization to make results (and associated data sources) easy to access.  
+1. define/identify sample regions and organisms  
+2. generate/retrieve spatio-taxonomic species checklist at scale and on-demand (e.g.https://github.com/jhpoelen/effechecka, Map of Life mol.org)  
+3. define completeness measures and estimate completeness of organisms
+4. develop/adopt similarity measures for checklists
+5. create a web-accessible visualization to make results (and associated data sources) easy to access.  
 
 
 ####Timeline
-* Mid Nov 2015 - submit Big Ideas proposal
-* Mid Dec 2015 - complete demo tool of 4 islands
+* Mid-Nov 2015 - submit Big Ideas proposal
+* Mid-Dec 2015 - complete demo tool of 4 islands
 * Early 2016 - expand biodiversity tool to more regions and more organisms
 * Mid 2016 - aggregate comparison data between regions
 * Late 2016 - get feedback from researchers and refine tool
