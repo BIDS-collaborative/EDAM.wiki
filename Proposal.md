@@ -65,7 +65,7 @@ Listed below are the aims for Phase I:
 ####Team Bios
 * Jorrit Poelen 
 
-* Jonathan Wang
+* Jonathan Wang - Jonathan is a junior undergraduate student studying computer science and statistics. He has experience with data analysis and developing web apps. In the scope of this project, Jonathan is helping to clean and model the data as well as integrating our research into a web app to present our findings.
 
 * Nisreen Hejab
 
