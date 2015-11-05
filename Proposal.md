@@ -37,23 +37,30 @@ Ecostation biodiversity data summaries are derived from openly available biodive
 Information on species distribution in space is essential for effective management of biodiversity and ecosystems and in addressing ecological and evolutionary questions. Recent studies have shown that gaps in digital accessible information (DAI) on species distributions hinders the efforts of ecosystem and biodiversity services to protect and conserve endangered species.(1). Outside a few regions, DAI on point occurrences provides a very limited and biased inventories of species . Achieving international targets on biodiversity knowledge requires that information gaps to be identified. Multi model inference shows that completeness is limited by distance to researchers, locally available research funding and the ability  and willingness to participate in data sharing networks. The EDAM project aims at building a platform that compresses data  which enables data sharing to enable a wholesome, side by side data comparison of ecosystems. These aims would be achieved by automating data processing algorithms to compile species lists and associated  food webs for participating ecostations, estimating the completeness of the lists and webs, calculating similarity of the lists and webs and creating a web accessible visualization tool that allows comparison. 
 
 
-####Goals/times lines
+####Goals
 
-Given the availability of relevant ecolological data and the limited scope of needed data processing capabilities, a first prototype of EDAM Phase I is would focus on 4 Islands as test ecosystems.  We have initiated collaborations with scientists on each of these Islands. The Islands and our contacts there are bellow:
+Given the availability of relevant ecolological data and the limited scope of needed data processing capabilities, a first prototype of EDAM Phase I would focus on 4 islands as test ecosystems.  We have initiated collaborations with scientists on each of these islands:
 
-* Moorea,French Polynesia(Richard GumpResearchStation)
-* Friday Harbor, Washington, USA (Friday HarborLaboratories)
+* Moorea,French Polynesia(Richard Gump Research Station)
+* Friday Harbor, Washington, USA (Friday Harbor Laboratories)
 * Kaua'i ,Hawai'i, USA (University of Hawaii SOEST)
 * Galápagos Islands,Ecuador (Galapagos Conservancy)
 
-####Phase I aims  
+Listed below are the aims for Phase I:
 1. (scope) define/identify spatial and taxonomic ranges for ecostations  
-2. (data) generate/retrieve spatio-taxonomic species checklist at scale and on- demand (e.g.https://github.com/jhpoelen/effechecka, Map of Life mol.org)  
+2. (data) generate/retrieve spatio-taxonomic species checklist at scale and on-demand (e.g.https://github.com/jhpoelen/effechecka, Map of Life mol.org)  
 3. (data) construct local biotic interaction webs based on species interaction data and spatially explicit checklist: occurrence + interaction = local biotic interaction web estimate.  
 4. (model, analysis) develop/adopt similarity measures for checklists and biotic interaction webs  
 5. (model, analysis) develop/adopt completeness measures for checklists and biotic interaction webs  
 6. (share) create a web-accessible visualization to make results (and associated data sources) easy to access.  
 
+
+####Timeline
+* Mid Nov 2015 - submit Big Ideas proposal
+* Mid Dec 2015 - complete demo tool of 4 islands
+* Early 2016 - expand biodiversity tool to more regions and more organisms
+* Mid 2016 - aggregate comparison data between regions
+* Late 2016 - get feedback from researchers and refine tool
 
 
 ####Team Bios
