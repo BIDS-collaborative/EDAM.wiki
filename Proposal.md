@@ -50,7 +50,7 @@ Information on species distribution in space is essential for effective manageme
 
 * Nisreen Hejab
 
-* Carlo Liquido
+* Carlo Liquido - Carlo is a graduate student at the School of Information focusing on data science and information visualization. He is focusing his efforts on the UI/UX and front-end side of the project.
 
 * Vedant Saran
 
