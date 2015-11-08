@@ -25,7 +25,7 @@ Proposal elements
 
 ###Draft #1 - Ecostations Data Access Monitor (EDAM)
 
-####Project Summary
+####Summary
 
 Systems biology is revolutionizing medicine leading to a Predictive, Preventative, Personalized, and Participatory (P4) approach. Yet human wellbeing is also inherently linked to healthy societies and environments (sustainability). Our ultimate goal is to simulate social and ecological systems by creating the Island Digital Ecosystem Avatars (IDEA) Consortium.  IDEA Consortium is an open science initiative in systems ecology. Its primary mission is to conduct the basic scientific research needed to build use-oriented simulations (avatars) of entire social-ecological systems. In order to develop IDEA, our first step is to build a tool to enable scientists to compare ecological data side by side. The tool we are developing is named EDAM for Ecostations Data Access Monitor (EDAM).  Islands are the most scientifically tractable places for this and we begin with one of the best known: Moorea, French Polynesia. The Moorea IDEA will be a sustainability simulator modeling links and feedbacks between climate, environment, biodiversity, and human activities across a coupled marine-terrestrial landscape. 
 
@@ -37,7 +37,7 @@ As large biodiversity collections and environmental data are accessible online, 
 
 Ecostation biodiversity data summaries are derived from openly available biodiversity data repositories (e.g. GBIF, iDigBio, GloBI). Initially only species lists and associated food webs are compiled for participating ecostations using automated data processing algorithms. For each ecostation, the completeness of the lists and webs are estimated. Also, the similarity of the lists and webs are calculated across the spatially separated island ecosystems to highlight ecological likeness. By providing EDAM, spatially and institutionally disjointed projects now have a data- driven method to see how much ecological data is available for specific spatio- taxonomic spaces. We hope that comparing available ecological data across ecostations will help stimulate collaboration between scientists, technologists, educators, local governments and research foundations to help better understand and sustain ecosystems around us.
 
-Needs Statement:  
+####Needs Statement:  
 High-throughput data collection techniques and large-scale computing are transforming our understanding of ecosystems, making convergent scientific frameworks a research priority [1]. As human activities increasingly impact ecosystem processes, we need “a new kind of ecology” that focuses on how whole communities of organisms interact with people and the physical environment at the scale of landscapes or catchments [2]. This requires an e-infrastructure for data intensive science that enables the integration of computational physics, chemistry, biology, ecology, and social science. Such an advance would allow researchers to (1) characterize the multidisciplinary functional attributes of social-ecological systems; (2) quantify the relationships between those functional attributes under historic and current conditions; and (3) model the trajectories of goods and services under a range of policy-driven scenarios and environmental conditions. The resulting knowledge would improve our  ability to predict human and natural change at scales relevant to policy decisions and management/conservation actions. 
 
 Information on species distribution in space is essential for effective management of biodiversity and ecosystems and in addressing ecological and evolutionary questions. Recent studies have shown that gaps in digital accessible information (DAI) on species distributions hinders the efforts of ecosystem and biodiversity services to protect and conserve endangered species.(1). Outside a few regions, DAI on point occurrences provides a very limited and biased inventories of species . Achieving international targets on biodiversity knowledge requires that information gaps to be identified. Multi model inference shows that completeness is limited by distance to researchers, locally available research funding and the ability  and willingness to participate in data sharing networks. The EDAM project aims at building a platform that compresses data  which enables data sharing to enable a wholesome, side by side data comparison of ecosystems. These aims would be achieved by automating data processing algorithms to compile species lists and associated  food webs for participating ecostations, estimating the completeness of the lists and webs, calculating similarity of the lists and webs and creating a web accessible visualization tool that allows comparison. 
@@ -63,9 +63,12 @@ Information on species distribution in space is essential for effective manageme
 
 
 ####References
-* Meyer, C. et al., 2015. Global priorities for an effective information basis of biodiversity distributions. Nat Comms, 6, p.8221  
-* Butchart, S. H. M.et al.Global biodiversity: indicators of recent declines.Science328,1164–1168(2010).  
-* Boitani, L.et al.What spatial data do we need to develop global mammal conservation strategies?Philos. Trans. R. Soc. Lond. B. Biol. Sci366, 2623–2632(2011).  
-* Global Biodiversity Information Facility (GBIF,http://gbif.org)  
-* Matthews, T.J. et al., 2014. Thresholds and the species-area relationship: a synthetic analysis of habitat island datasets K. C. Burns, ed. J. Biogeogr., 41(5), pp.1018–1028.  
-* The Theory of Island Biogeography by Robert H. MacArthur & Edward O. Wilson
+ 1.  National Research Council: Convergence : Facilitating Transdisciplinary Integration of Life Sciences , Physical Sciences , Engineering , and Beyond. 2014.
+2. Mace G: Ecology must evolve. Nature 2013, 503:191–2.
+3. Karr JR, Sanghvi JC, Macklin DN, Gutschow M V, Jacobs JM, Bolival B, Assad-Garcia N, Glass JI, Covert MW: A whole-cell computational model predicts phenotype from genotype. Cell 2012, 150:389–401.
+4.  Meyer, C. et al., 2015. Global priorities for an effective information basis of biodiversity distributions. Nat Comms, 6, p.8221
+5. Butchart, S. H. M.et al.Global biodiversity: indicators of recent declines.Science328,1164–1168(2010).
+6. Boitani, L.et al.What spatial data do we need to develop global mammal conservation strategies?Philos. Trans. R. Soc. Lond. B. Biol. Sci366, 2623–2632(2011).
+7. Global Biodiversity Information Facility (GBIF,http://gbif.org)
+8. Matthews, T.J. et al., 2014. Thresholds and the species-area relationship: a synthetic analysis of habitat island datasets K. C. Burns, ed. J. Biogeogr., 41(5), pp.1018–1028.
+9. The Theory of Island Biogeography by Robert H. MacArthur & Edward O. Wilson
