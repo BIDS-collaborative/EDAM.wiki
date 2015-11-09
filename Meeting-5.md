@@ -31,8 +31,8 @@ Jonathan, Jong-kai, Carlos
 * marketing
   * Rather than promote sharing by creating competition, we should try to see this from a complementary, tool-sharing perspective
   * We should promote discussions between data providers and eco-station managers (list contact information)
-  * Searching the common species could be the function of the most interest among scientists
-  * Yet, Different research interest could require different fields in the data, we should talk to more scientist to have a better design
+  * Searching the common species could be the feature of most interests among scientists
+  * Yet, Different research interest could require different fields in the data, we should talk to more scientists to have a better model design
   * Before our tool, scientist are already sharing data through email and meetings (but rather privately)
     * We should demonstrate better capability to their existing tools
     * One big pain is: if scientist need a quick and dirty estimations, they don’t quite have a tool (say during a flood or volcano eruption, what is the impact to local species? What is the priority of rescues or human-aided migration, if any? How to determine such priority based on data?)
