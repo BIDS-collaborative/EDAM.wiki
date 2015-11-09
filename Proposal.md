@@ -54,8 +54,6 @@ Information on species distribution in space is essential for effective manageme
   * on-site ecostation visits
 
 ####Team Bios
-* Jorrit Poelen 
-
 * Jonathan Wang - Jonathan is a junior undergraduate student studying computer science and statistics. He has experience with data analysis and developing web apps. In the scope of this project, Jonathan is helping to clean and model the data as well as integrating our research into a web app to present our findings.
 
 * Nisreen Hejab
@@ -67,6 +65,8 @@ Information on species distribution in space is essential for effective manageme
 * Jong-kai Yang
 
 * Tong Zhang - Tong is a junior undergraduate student studying industrial engineering and operations research. She has experience with data visualization and analysis in optimization area. She is also helping to design the UI/UX of the project. 
+
+* Jorrit Poelen - Jorrit is a freelance software engineer based in Oakland, California with 15+ years of experience in academia, industry and startup environments. He was awarded an Encyclopedia of Life Rubenstein Fellowship, created Global Biotic Interactions, published a paper in Ecological Informatics, and has ongoing collaborations spanning many non-profit and academic organizations (e.g. Manylabs, Encyclopedia of Life, rOpenSci, iNaturalist, Texas A&M). Jorrit is a mentor/advisor for the EDAM project.
 
 ####References
  1. National Research Council: Convergence : Facilitating Transdisciplinary Integration of Life Sciences,Physical Sciences , Engineering , and Beyond. 2014.  
