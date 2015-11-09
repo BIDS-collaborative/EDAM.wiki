@@ -24,7 +24,7 @@ Ecostation biodiversity data summaries are derived from openly available biodive
 
 * Carlo Liquido - Carlo is a graduate student at the School of Information focusing on data science and information visualization. He is focusing his efforts on the UI/UX and front-end side of the project.
 
-* Vedant Saran
+* Vedant Saran - Vedant is a freshman undergraduate student studying electrical engineering and computer science. He has experience with data science and visualization, and is working on the data collection part of the project. 
 
 * Jong-kai Yang
 
