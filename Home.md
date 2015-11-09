@@ -19,7 +19,7 @@ Nisreen Hejab| @nhejab | Ph.D student in Biophysics/Structural Biology
 Carlo Liquido | @koalaboy808 | Graduate student in School of Information
 Vedant Saran | @vedants | Freshman studying EE/CS
 Jong-kai Yang | @GitOnion | Graduate student at School of Information
-Tong Zhang | @tongzhang1995 |
+Tong Zhang | @tongzhang1995 | junior studying Industrial Engineering and Operation Research
 
 ###Island Ecostation Candidates
 
