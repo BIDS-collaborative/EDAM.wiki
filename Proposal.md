@@ -66,12 +66,12 @@ Late 2016 - get feedback from researchers and refine tool
 * Tong Zhang - Tong is a junior undergraduate student studying industrial engineering and operations research. She has experience with data visualization and analysis in optimization area. She is also helping to design the UI/UX of the project. 
 
 ####References
- [1]: National Research Council: Convergence : Facilitating Transdisciplinary Integration of Life Sciences,Physical Sciences , Engineering , and Beyond. 2014.
- [2]: Mace G: Ecology must evolve. Nature 2013, 503:191–2.
- [3]: Karr JR, Sanghvi JC, Macklin DN, Gutschow M V, Jacobs JM, Bolival B, Assad-Garcia N, Glass JI, Covert MW: A whole-cell computational model predicts phenotype from genotype. Cell 2012, 150:389–401.
- [4]:  Meyer, C. et al., 2015. Global priorities for an effective information basis of biodiversity distributions. Nat Comms, 6, p.8221
- [5]: Butchart, S. H. M.et al.Global biodiversity: indicators of recent declines.Science328,1164–1168(2010).
- [6]: Boitani, L.et al.What spatial data do we need to develop global mammal conservation strategies?Philos. Trans. R. Soc. Lond. B. Biol. Sci366, 2623–2632(2011).
- [7]: Global Biodiversity Information Facility (http://gbif.org)
- [8]: Matthews, T.J. et al., 2014. Thresholds and the species-area relationship: a synthetic analysis of habitat island datasets K. C. Burns, ed. J. Biogeogr., 41(5), pp.1018–1028.
- [9]: The Theory of Island Biogeography by Robert H. MacArthur & Edward O. Wilson
+ 1. National Research Council: Convergence : Facilitating Transdisciplinary Integration of Life Sciences,Physical Sciences , Engineering , and Beyond. 2014.  
+ 2. Mace G: Ecology must evolve. Nature 2013, 503:191–2.  
+ 3. Karr JR, Sanghvi JC, Macklin DN, Gutschow M V, Jacobs JM, Bolival B, Assad-Garcia N, Glass JI, Covert MW: A whole-cell computational model predicts phenotype from genotype. Cell 2012, 150:389–401.  
+ 4.  Meyer, C. et al., 2015. Global priorities for an effective information basis of biodiversity distributions. Nat Comms, 6, p.8221  
+ 5. Butchart, S. H. M.et al.Global biodiversity: indicators of recent declines.Science328,1164–1168(2010).  
+ 6. Boitani, L.et al.What spatial data do we need to develop global mammal conservation strategies?Philos. Trans. R. Soc. Lond. B. Biol. Sci366, 2623–2632(2011).  
+ 7. Global Biodiversity Information Facility (http://gbif.org)  
+ 8. Matthews, T.J. et al., 2014. Thresholds and the species-area relationship: a synthetic analysis of habitat island datasets K. C. Burns, ed. J. Biogeogr., 41(5), pp.1018–1028.  
+ 9. The Theory of Island Biogeography by Robert H. MacArthur & Edward O. Wilson
