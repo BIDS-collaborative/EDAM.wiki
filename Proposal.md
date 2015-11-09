@@ -1,27 +1,5 @@
-Big Ideas Proposal 
-
-FORMATTING:
-
-TITLE: Ecostations Data Access Monitor (EDAM)
-
-Proposal elements 
-
-* 300 words Project Summary: Summary of your idea and its intended impact, explain to the judges what will be achieved by the project
-
-* 50 words Summary: Our elevator pitch
-  
-* Needs Statement: Collect background data on the need to be addressed so that your arguments are well-documented through: 
-  * Research/statistics on the problem
-  * Research/statistics about the community you wish to serve 
-  * Research what has been done in the past to address this problem and where those solutions fell short
-  * Time line: Describes when the specific activities that will take place to achieve the objects.  You want to show the judges that you can accomplish your project in a reasonable amount of time, but don’t promise more than your team can realistically do.
-
-* Team Bios: ½ page 
-  * Convince judges that your team has the capabilities to do what you say you'll do. Note relevant accomplishments, training, and areas of expertise
-
-* Preliminary Budget: Sketch out the broad outlines of the budget, use budget template (on website)
-
------------------------------
+[link](https://docs.google.com/document/d/1tJCACnG6KyGdF-N2MWc92EsacyAG4iGTZ0a4AWhSoog/edit#) to google doc  
+[link](https://prezi.com/zdksw9qfz2lt/2014-2015-big-ideasberkeley-pre-proposal-writing-workshop/?utm_campaign=share&utm_medium=copy) to writing workshop presentation  
 
 ###Ecostations Data Access Monitor (EDAM) Proposal
 
