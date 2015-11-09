@@ -56,7 +56,7 @@ Information on species distribution in space is essential for effective manageme
 
 * Jong-kai Yang
 
-* Tong Zhang
+* Tong Zhang - Tong is a junior undergraduate student studying industrial engineering and operations research. She has experience with data visualization and analysis in optimization area. She is also helping to design the UI/UX of the project. 
 
 
 ####Preliminary Budget 
