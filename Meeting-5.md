@@ -19,7 +19,7 @@ Jonathan, Jong-kai, Carlos
   * Would be great if we could add the time dimension to our website (ex: a time slider bar to show the evolving of occurrence data)
 * completeness over area
   * The fuzziness of the area selection doesn’t really matter to biologists, species do move/migrate
-  * Island as a natural border is a good enough
+  * Islands as natural border is good enough
 * add more organisms
   * start with birds, mammals, amphibian, reptiles
   * Aside from GBIF, we should also look into other public data (from state agencies)
@@ -27,7 +27,7 @@ Jonathan, Jong-kai, Carlos
   * We could also allow citizens to submit their observations (But we should label the data source, either from scientist or from citizen)
 * Inference
   * It is also possible to use knowledge of data-completed area to infer the existence of unobserved species in incompletely-documented area
-  * Jong-kai's comment: I don't think we should go this route though, this is orthogonal to our goal: promote data-sharing
+    * Jong-kai's comment: I don't think we should go this route though, this is orthogonal to our goal: promote data-sharing
 * marketing
   * Rather than promote sharing by creating competition, we should try to see this from a complementary, tool-sharing perspective
   * We should promote discussions between data providers and eco-station managers (list contact information)
