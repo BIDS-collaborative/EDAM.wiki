@@ -46,6 +46,9 @@ Information on species distribution in space is essential for effective manageme
 * Late 2016 - get feedback from researchers and refine tool
 
 ####Preliminary Budget 
+* Server Hosting - $150
+* Research Funding - $1000
+* Travel - $2000
 
 ####Team Bios
 * Jorrit Poelen 
