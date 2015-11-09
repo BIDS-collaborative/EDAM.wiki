@@ -40,6 +40,15 @@ High-throughput data collection techniques and large-scale computing are transfo
 
 Information on species distribution in space is essential for effective management of biodiversity and ecosystems and in addressing ecological and evolutionary questions. Recent studies have shown that gaps in digital accessible information (DAI) on species distributions hinders the efforts of ecosystem and biodiversity services to protect and conserve endangered species [1]. Outside a few regions, DAI on point occurrences provide a very limited and biased inventory of species. Achieving international targets on biodiversity knowledge requires that information gaps be identified. Multi-model inference shows that completeness is limited by distance to researchers, locally available research funding and the ability and willingness to participate in data sharing networks. The EDAM project aims to build a platform that compresses data, enabling data sharing to enable a wholesome, side-by-side data comparison of ecosystems. These aims would be achieved by automating data processing algorithms to compile species lists and associated food webs for participating ecostations, estimating the completeness of the lists and webs, calculating similarity of the lists and webs and creating a web accessible visualization tool that allows comparison. 
 
+####Timeline
+
+Mid-Nov 2015 - submit Big Ideas proposal
+Mid-Dec 2015 - complete demo tool of 4 islands
+Early 2016 - expand biodiversity tool to more regions and more organisms
+Mid 2016 - aggregate comparison data between regions
+Late 2016 - get feedback from researchers and refine tool
+
+####Preliminary Budget 
 
 ####Team Bios
 * Jorrit Poelen 
@@ -56,17 +65,13 @@ Information on species distribution in space is essential for effective manageme
 
 * Tong Zhang - Tong is a junior undergraduate student studying industrial engineering and operations research. She has experience with data visualization and analysis in optimization area. She is also helping to design the UI/UX of the project. 
 
-
-####Preliminary Budget 
-
-
 ####References
- *  National Research Council: Convergence : Facilitating Transdisciplinary Integration of Life Sciences,Physical Sciences , Engineering , and Beyond. 2014.
- * Mace G: Ecology must evolve. Nature 2013, 503:191–2.
- * Karr JR, Sanghvi JC, Macklin DN, Gutschow M V, Jacobs JM, Bolival B, Assad-Garcia N, Glass JI, Covert MW: A whole-cell computational model predicts phenotype from genotype. Cell 2012, 150:389–401.
- *  Meyer, C. et al., 2015. Global priorities for an effective information basis of biodiversity distributions. Nat Comms, 6, p.8221
- * Butchart, S. H. M.et al.Global biodiversity: indicators of recent declines.Science328,1164–1168(2010).
- * Boitani, L.et al.What spatial data do we need to develop global mammal conservation strategies?Philos. Trans. R. Soc. Lond. B. Biol. Sci366, 2623–2632(2011).
- * Global Biodiversity Information Facility (GBIF,http://gbif.org)
- * Matthews, T.J. et al., 2014. Thresholds and the species-area relationship: a synthetic analysis of habitat island datasets K. C. Burns, ed. J. Biogeogr., 41(5), pp.1018–1028.
- * The Theory of Island Biogeography by Robert H. MacArthur & Edward O. Wilson
+ [1]: National Research Council: Convergence : Facilitating Transdisciplinary Integration of Life Sciences,Physical Sciences , Engineering , and Beyond. 2014.
+ [2]: Mace G: Ecology must evolve. Nature 2013, 503:191–2.
+ [3]: Karr JR, Sanghvi JC, Macklin DN, Gutschow M V, Jacobs JM, Bolival B, Assad-Garcia N, Glass JI, Covert MW: A whole-cell computational model predicts phenotype from genotype. Cell 2012, 150:389–401.
+ [4]:  Meyer, C. et al., 2015. Global priorities for an effective information basis of biodiversity distributions. Nat Comms, 6, p.8221
+ [5]: Butchart, S. H. M.et al.Global biodiversity: indicators of recent declines.Science328,1164–1168(2010).
+ [6]: Boitani, L.et al.What spatial data do we need to develop global mammal conservation strategies?Philos. Trans. R. Soc. Lond. B. Biol. Sci366, 2623–2632(2011).
+ [7]: Global Biodiversity Information Facility (http://gbif.org)
+ [8]: Matthews, T.J. et al., 2014. Thresholds and the species-area relationship: a synthetic analysis of habitat island datasets K. C. Burns, ed. J. Biogeogr., 41(5), pp.1018–1028.
+ [9]: The Theory of Island Biogeography by Robert H. MacArthur & Edward O. Wilson
