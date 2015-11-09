@@ -4,6 +4,7 @@
   * [[Researcher Use Cases]]
   * [[Funder Use Cases]]
   * [[Completeness Metric]]
+  * [[EDAM Proposal (obsolete)]]
 * [[Meeting Notes]]
   * [[Notes Template]]
   * [[Meeting 2]]
