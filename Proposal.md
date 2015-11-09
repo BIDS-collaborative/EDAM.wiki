@@ -32,7 +32,7 @@ Systems biology is revolutionizing medicine leading to a Predictive, Preventativ
 Ecostation biodiversity data summaries are derived from openly available biodiversity data repositories (e.g. GBIF, iDigBio, GloBI). Initially only species lists and associated food webs are compiled for participating ecostations using automated data processing algorithms. For each ecostation, the completeness of the lists and webs are estimated. Also, the similarity of the lists and webs are calculated across the spatially separated island ecosystems to highlight ecological likeness. With EDAM, spatially and institutionally disjointed projects now have a data-driven method to see how much ecological data is available for specific spatio-taxonomic spaces. We hope that comparing available ecological data across ecostations will help stimulate collaboration between scientists, technologists, educators, local governments and research foundations to help better understand and sustain ecosystems around us.
 
 
-####Project Summary and Needs Statement
+####Pitch
 As large biodiversity collections and environmental data are accessible online, global research communities have an unprecedented access to datasets. Now that methods are within reach to combine and process biodiversity data at global scales, institutions can start to re-examine existing data to coordinate data collection efforts, evolve data sharing strategies and discover methods to efficiently sustain ecosystems. A first step toward integrating the data is to provide a side-by-side comparison of existing data associated with active ecostation communities to stimulate knowledge sharing and collaboration.
 
 ####Needs Statement:  
