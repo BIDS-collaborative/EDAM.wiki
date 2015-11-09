@@ -35,7 +35,7 @@ Jonathan, Jong-kai, Carlos
   * Yet, Different research interest could require different fields in the data, we should talk to more scientists to have a better model design
   * Before our tool, scientist are already sharing data through email and meetings (but rather privately)
     * We should demonstrate better capability to their existing tools
-    * One big pain is: if scientist need a quick and dirty estimations, they don’t quite have a tool (say during a flood or volcano eruption, what is the impact to local species? What is the priority of rescues or human-aided migration, if any? How to determine such priority based on data?)
+    * One big pain is: if scientists need a quick and dirty estimations, they don’t quite have a tool (say during a flood or volcano eruption, what is the impact to local species? What is the priority of rescues or human-aided migration, if any? How to determine such priority based on data?)
 
 ####Actions
 Short-term:
