@@ -10,6 +10,8 @@ Jonathan, Jong-kai, Carlos
 5. Assign issues
 
 ####Seminar Feedback
+* Biologists don't seem to agree on the completeness measure.
+** According to people from EOL, marine life researchers have another estimates for species completeness
 * completeness over time
 * add more organisms
 * marketing, back story
