@@ -11,7 +11,9 @@ Jonathan, Jong-kai, Carlos
 
 ####Seminar Feedback
 * Biologists don't seem to agree on the completeness measure.
-- According to people from EOL, marine life researchers have another estimates for species completeness
+  * According to people from EOL, marine life researchers have another estimate for species completeness
+    * We should explain somewhere on the page where do we get our estimate from
+    * Or maybe we should provide options for evaluating completeness in other calculation metrics (in the future)
 * completeness over time
 * add more organisms
 * marketing, back story
