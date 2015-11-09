@@ -1,4 +1,5 @@
 [link](https://docs.google.com/document/d/1tJCACnG6KyGdF-N2MWc92EsacyAG4iGTZ0a4AWhSoog/edit#) to google doc  
+[link](http://bigideas.berkeley.edu/rules/) to pre-proposal requirements  
 [link](https://prezi.com/zdksw9qfz2lt/2014-2015-big-ideasberkeley-pre-proposal-writing-workshop/?utm_campaign=share&utm_medium=copy) to writing workshop presentation  
 
 ###Ecostations Data Access Monitor (EDAM) Proposal
@@ -15,21 +16,6 @@ Ecostation biodiversity data summaries are derived from openly available biodive
 High-throughput data collection techniques and large-scale computing are transforming our understanding of ecosystems, making convergent scientific frameworks a research priority [1]. As human activities increasingly impact ecosystem processes, we need “a new kind of ecology” that focuses on how whole communities of organisms interact with people and the physical environment at the scale of landscapes or catchments [2]. This requires an e-infrastructure for data intensive science that enables the integration of computational physics, chemistry, biology, ecology, and social science. Such an advance would allow researchers to (1) characterize the multidisciplinary functional attributes of social-ecological systems; (2) quantify the relationships between those functional attributes under historic and current conditions; and (3) model the trajectories of goods and services under a range of policy-driven scenarios and environmental conditions. The resulting knowledge would improve our  ability to predict human and natural change at scales relevant to policy decisions and management/conservation actions. 
 
 Information on species distribution in space is essential for effective management of biodiversity and ecosystems and in addressing ecological and evolutionary questions. Recent studies have shown that gaps in digital accessible information (DAI) on species distributions hinders the efforts of ecosystem and biodiversity services to protect and conserve endangered species [1]. Outside a few regions, DAI on point occurrences provide a very limited and biased inventory of species. Achieving international targets on biodiversity knowledge requires that information gaps be identified. Multi-model inference shows that completeness is limited by distance to researchers, locally available research funding and the ability and willingness to participate in data sharing networks. The EDAM project aims to build a platform that compresses data, enabling data sharing to enable a wholesome, side-by-side data comparison of ecosystems. These aims would be achieved by automating data processing algorithms to compile species lists and associated food webs for participating ecostations, estimating the completeness of the lists and webs, calculating similarity of the lists and webs and creating a web accessible visualization tool that allows comparison. 
-
-####Timeline
-* Mid-Nov 2015 - submit Big Ideas proposal
-* Mid-Dec 2015 - complete demo tool of 4 islands
-* Early 2016 - expand biodiversity tool to more regions and more organisms
-* Mid 2016 - aggregate comparison data between regions
-* Late 2016 - get feedback from researchers and refine tool
-
-####Preliminary Budget 
-* Server Hosting - $150
-  * for initial 2 years
-* Research Funding - $1000
-  * incentives to promote research collaboration
-* Travel - $2000
-  * on-site ecostation visits
 
 ####Team Bios
 * Jonathan Wang - Jonathan is a junior undergraduate student studying computer science and statistics. He has experience with data analysis and developing web apps. In the scope of this project, Jonathan is helping to clean and model the data as well as integrating our research into a web app to present our findings.
