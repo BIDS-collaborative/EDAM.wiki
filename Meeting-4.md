@@ -21,16 +21,21 @@ Jonathan, Jong-Kai, Vedant, Tong, Jorrit
   * pertinent information
   * ranking islands by completeness <-> funding
   * common species
+* define target users
+ * User interviews:What information do users want to on our website?
 
 ####Island Comparison
 * function of size and distance
 * multiple islands are represented as 1 island system
 * completeness data based on GBIF and 'experts'
+ * May be want to look into how they (GBIF and 'experts') implemented the completeness
 
 ####Actions
 * Progress on proposal
 * Define use cases (funding providers) and answer questions/address features 
 * Find common species, features to encourage collaboration
+* Identify sources of funding (i.e common interest on island or sponsorships)
 * Identify what to present (Vedant/Jong-kai)
-* How to present data on map (Tong/Carlos)
+* Summarize completeness metric on wiki page (Vedant)
+* How to present data on map/ What features should be added (Tong/Carlos)
 * Integrate into page for presentation (Jonathan)
