@@ -47,8 +47,11 @@ Information on species distribution in space is essential for effective manageme
 
 ####Preliminary Budget 
 * Server Hosting - $150
+  * for initial 2 years
 * Research Funding - $1000
+  * incentives to promote research collaboration
 * Travel - $2000
+  * on-site ecostation visits
 
 ####Team Bios
 * Jorrit Poelen 
