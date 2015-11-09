@@ -26,7 +26,7 @@ Ecostation biodiversity data summaries are derived from openly available biodive
 
 * Vedant Saran - Vedant is a freshman undergraduate student studying electrical engineering and computer science. He has experience with data science and visualization, and is working on the data collection part of the project. 
 
-* Jong-kai Yang
+* Jong-kai Yang - Jong-kai is a graduate student at the School of Information focusing on biosensors and data science. He contributes to the project his experience in web-based SaaS business development and business analysis.
 
 * Tong Zhang - Tong is a junior undergraduate student studying industrial engineering and operations research. She has experience with data visualization and analysis in optimization area. She is also helping to design the UI/UX of the project. 
 
