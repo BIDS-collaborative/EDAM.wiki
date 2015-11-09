@@ -41,12 +41,11 @@ High-throughput data collection techniques and large-scale computing are transfo
 Information on species distribution in space is essential for effective management of biodiversity and ecosystems and in addressing ecological and evolutionary questions. Recent studies have shown that gaps in digital accessible information (DAI) on species distributions hinders the efforts of ecosystem and biodiversity services to protect and conserve endangered species [1]. Outside a few regions, DAI on point occurrences provide a very limited and biased inventory of species. Achieving international targets on biodiversity knowledge requires that information gaps be identified. Multi-model inference shows that completeness is limited by distance to researchers, locally available research funding and the ability and willingness to participate in data sharing networks. The EDAM project aims to build a platform that compresses data, enabling data sharing to enable a wholesome, side-by-side data comparison of ecosystems. These aims would be achieved by automating data processing algorithms to compile species lists and associated food webs for participating ecostations, estimating the completeness of the lists and webs, calculating similarity of the lists and webs and creating a web accessible visualization tool that allows comparison. 
 
 ####Timeline
-
-Mid-Nov 2015 - submit Big Ideas proposal
-Mid-Dec 2015 - complete demo tool of 4 islands
-Early 2016 - expand biodiversity tool to more regions and more organisms
-Mid 2016 - aggregate comparison data between regions
-Late 2016 - get feedback from researchers and refine tool
+* Mid-Nov 2015 - submit Big Ideas proposal
+* Mid-Dec 2015 - complete demo tool of 4 islands
+* Early 2016 - expand biodiversity tool to more regions and more organisms
+* Mid 2016 - aggregate comparison data between regions
+* Late 2016 - get feedback from researchers and refine tool
 
 ####Preliminary Budget 
 
