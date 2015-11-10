@@ -4,7 +4,7 @@ Completeness is defined as the ratio of expert-predicted species richness docume
 
 *Records* : Taken from GBIF and cleansed for taxonomic validation ( must be an actual bird) and geographical validation ( must actually belong to that area; no zoos etc.). Point data is plotted onto world map and divided into regions of varying granularity, the smallest being 110 sq. km.
 
-*Expert-predicted richness*: Still unknown how they calculated. 
+*Expert-predicted richness*: Still unknown how they calculated. From a discussion with Robert Guralnick and Jorrit on Nov 5 2015 it appears that the export richness predictions are derived from International Union for Conservation of Nature (IUCN, http://iucn.org). 
 
 ##### Issues in using this metric: 
 *Issue 1* : Cant validate the accuracy of their data since the experts are unknown. 
