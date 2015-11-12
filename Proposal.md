@@ -20,7 +20,7 @@ Ecostation biodiversity data summaries are derived from openly available biodive
 ####Team Bios
 * Jonathan Wang - Jonathan is a junior undergraduate student studying computer science and statistics. He has experience with data analysis and developing web apps. In the scope of this project, Jonathan is helping to clean and model the data as well as integrating our research into a web app to present our findings.
 
-* Nisreen Hejab
+* Nisreen Hejab - Nisreen is a graduate student at the Comparative Biochemistry program. She focuses on 3D atomic modeling of proteins and pharmaceutical ligands. She has experience with data collection, processing and modeling. 
 
 * Carlo Liquido - Carlo is a graduate student at the School of Information focusing on data science and information visualization. He is focusing his efforts on the UI/UX and front-end side of the project.
 
