@@ -1,6 +1,6 @@
 11/6 10:00-11:00am 371 Barrows Hall
 ####Attendees
-Jonathan, Jong-kai, Carlos
+Jonathan, Jong-kai, Carlos, Jorrit (remote), Jen Hammock (EOL, remote), Katja Schulz (EOL, remote) and Yurong He (Mayland's iSchool, remote)
 
 ####Agenda
 1. Seminar feedback
