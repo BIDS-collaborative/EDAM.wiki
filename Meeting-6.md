@@ -6,4 +6,19 @@
 2. Next Steps  
 3. Presentation  
 
+####Initial Problem
+Identify and visualize biodiversity data - available, locked, missing
+
+####Progress
+- Isolate problem to test islands/birds
+- Identify metric for total biodiversity
+- Acquire biodiversity data/sources
+- No longer looking for locked data?
+
+####Next Steps
+- Clean up data
+- Compare biodiversity among different sources
+- Present visualization
+- Expand analysis regions
+
 ####Actions
