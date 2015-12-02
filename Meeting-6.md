@@ -19,7 +19,9 @@ Identify and visualize biodiversity data - available, locked, missing
 - Clean up data
 - Pull data dynamically from APIs
 - Compare biodiversity among different sources
+- Completeness overtime? (how to acquire data)
 - Present visualization
 - Expand analysis regions
+- Promotion/marketing targets - research stations, data sources, funders
 
 ####Actions
