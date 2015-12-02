@@ -14,6 +14,7 @@ Identify and visualize biodiversity data - available, locked, missing
 - Identify metric for total biodiversity
 - Acquire biodiversity data/sources
 - No longer looking for locked data?
+- Research collaboration -> researchers~funding -> researchers~data source
 
 ####Next Steps
 - Clean up data
@@ -23,5 +24,3 @@ Identify and visualize biodiversity data - available, locked, missing
 - Present visualization
 - Expand analysis regions
 - Promotion/marketing targets - research stations, data sources, funders
-
-####Actions
