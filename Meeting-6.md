@@ -17,6 +17,7 @@ Identify and visualize biodiversity data - available, locked, missing
 
 ####Next Steps
 - Clean up data
+- Pull data dynamically from APIs
 - Compare biodiversity among different sources
 - Present visualization
 - Expand analysis regions
