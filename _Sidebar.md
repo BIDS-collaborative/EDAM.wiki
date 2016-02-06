@@ -13,4 +13,5 @@
   * [[Seminar (10/29) | Meeting_Seminar_29_Oct_2015]]
   * [[Meeting 5 (11/6) | Meeting 5]]
   * [[Meeting 6 (12/2) | Meeting 6]]
+  * [[Discussion (2/5) | Meeting_Discussion_5_Feb]]
   * [[Meeting 7 (2/9) | Meeting 7]]
