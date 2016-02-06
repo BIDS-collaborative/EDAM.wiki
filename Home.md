@@ -2,11 +2,11 @@ Welcome to the EDAM wiki!
 
 Please feel free to add pages, make updates and correct stuff. All pages are under version control, so no information is lost!
 
-[[Meeting Notes]] - a record of our meetings minutes
+[[Meeting Notes]]
 
-[[Information List]] - references to related initiatives / literature / other resources
+[[Information List]]
 
-[Issues/Action items](../issues) - where we keep track of our work
+[Issues/Action items](../issues)
 
 
 ###Contributors
