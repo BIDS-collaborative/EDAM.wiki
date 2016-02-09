@@ -1,5 +1,5 @@
-First Meeting of Semester 2
-BIDS 2/9 12-1pm
+First Meeting of Semester 2  
+BIDS 2/9 12-1pm 
 
 ### Agenda:  
 - Introduction  
