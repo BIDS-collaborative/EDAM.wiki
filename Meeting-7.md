@@ -1,13 +1,23 @@
 First Meeting of Semester 2
 
-Introduction
-Project Overview
-Team Assignments
-Tasks
+### Agenda:  
+Introduction  
+Project Overview  
+Team Assignments  
+Tasks  
 
-Data - Numfah(bugs), jong(reptiles), calvin(mammals)
-integration - roy(fish), vedant(birds)
+### Project Overview:  
+https://docs.google.com/presentation/d/1pmvymfIl8OfeyBKQ8HAjDQP50TDWwNSVX6Wh-v53XjQ/edit#slide=id.p  
 
-study data sources/format/structure
+### Team Assignments:  
+| Name | Team | Taxonomy focus |
+| Numfah | data | bugs |
+| Jong | data | reptiles |
+| Calvin | data | mammals |
+| Roy | integration | fish |
+| Vedant | integration | birds |
 
-https://docs.google.com/presentation/d/1pmvymfIl8OfeyBKQ8HAjDQP50TDWwNSVX6Wh-v53XjQ/edit#slide=id.p
+### Tasks:  
+- join gitter
+- research data sources
+- add info to wiki
