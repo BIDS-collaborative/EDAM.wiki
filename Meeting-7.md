@@ -1,5 +1,10 @@
 First Meeting of Semester 2
 
+Introduction
+Project Overview
+Team Assignments
+Tasks
+
 Data - Numfah(bugs), jong(reptiles), calvin(mammals)
 integration - roy(fish), vedant(birds)
 
