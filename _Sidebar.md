@@ -15,3 +15,4 @@
   * [[Meeting 6 (12/2) | Meeting 6]]
   * [[Discussion (2/5) | Meeting_Discussion_5_Feb]]
   * [[Meeting 7 (2/9) | Meeting 7]]
+  * [[Meeting 8 (2/16) | Meeting 8]]
