@@ -11,6 +11,7 @@ https://docs.google.com/presentation/d/1pmvymfIl8OfeyBKQ8HAjDQP50TDWwNSVX6Wh-v53
 
 ### Team Assignments:  
 | Name | Team | Taxonomy focus |
+| --- | --- | --- |
 | Numfah | data | bugs |
 | Jong | data | reptiles |
 | Calvin | data | mammals |
