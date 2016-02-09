@@ -1,10 +1,11 @@
 First Meeting of Semester 2
+BIDS 2/9 12-1pm
 
 ### Agenda:  
-Introduction  
-Project Overview  
-Team Assignments  
-Tasks  
+- Introduction  
+- Project Overview  
+- Team Assignments  
+- Tasks  
 
 ### Project Overview:  
 https://docs.google.com/presentation/d/1pmvymfIl8OfeyBKQ8HAjDQP50TDWwNSVX6Wh-v53XjQ/edit#slide=id.p  
