@@ -7,6 +7,10 @@ BIDS 2/16 12-1pm
 
 ### Some APIs:
 * [iNaturalist](https://www.inaturalist.org/pages/api+reference)
+* [Species+](http://api.speciesplus.net/documentation)
+* [GBIF](http://www.gbif.org/developer/summary)
+* [IDigBio](https://www.idigbio.org/wiki/index.php/IDigBio_API)
+* [EOL](http://eol.org/api)
 
 ### Get Started:
 * Data:
