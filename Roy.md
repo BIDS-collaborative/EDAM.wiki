@@ -24,7 +24,47 @@ Welcome to the Nonindigenous Aquatic Species (NAS) information resource for the 
 
      Database: https://www.sciencebase.gov/catalog/item/53da50a6e4b0477f68736d71
 
+     Database Collections: http://www.usgs.gov/core_science_systems/csas/webservices.html
+
      API: http://nas.er.usgs.gov/api/documentation.aspx
+
+# Ocean Biogeographic Information System USA
+OBIS-USA brings together marine biological occurrence data – recorded observations of identifiable marine species at a known time and place, collected primarily from U.S. Waters or with U.S. funding. Coordinated by the Core Science, Analytics, Synthesis, and Libraries (CSAS&L) Program of the United States Geological Survey (USGS), OBIS-USA, strives to meet national needs for access to marine data about the organisms and ecosystems.
+
+OBIS-USA is part of an international data sharing network (Ocean Biogeographic Information System, OBIS) coordinated by the Intergovernmental Oceanographic Commission, of UNESCO (United Nations Educational, Science and Cultural Organization International Oceanographic Data and Information Exchange. Federal coordination is done in collaboration with the participants of the ad hoc Biodiversity working group organized under the Interagency Working Group on Ocean Partnerships Subcommittee on Ocean Science and Technology.
+
+The data contained in OBIS-USA may be used in two different ways. First, using the data dashboard, users can visually examine the full collection of data down to the record level. Second, the Biogeographic Analysis Tool provides an analysis or summary of the biodiversity for defined geographic regions.
+
+    Data Base: http://www.usgs.gov/obis-usa/search/
+    
+    Data Search: http://iobis.org/mapper/
+
+    Data Management: http://www.usgs.gov/datamanagement/share/usgscatalogs.php
+
+# Bold Systems
+The Barcode of Life Data Systems is designed to support the generation and application of DNA barcode data. The platform consists of four main modules: a data portal, a database of barcode clusters, an educational portal, and a data collection workbench.
+
+    Website: http://boldsystems.org/
+
+    Database: http://boldsystems.org/index.php/databases
+
+# ITIS Integrated Taxonomic Information System
+
+    Website: http://www.itis.gov/
+
+    DataBase: http://www.itis.gov/access.html
+
+# Global BioDiversity Information Facility 
+
+   Website: http://www.gbif.org/
+
+   Data Sets: http://www.gbif.org/dataset
+
+# EOL: Encyclopedia of Life
+Global access to knowledge about life on Earth
+
+   Website: http://www.eol.org/
+
 
 
      
