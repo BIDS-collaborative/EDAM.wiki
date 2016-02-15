@@ -35,6 +35,6 @@ Data Format Table:
 ###Avibase
 http://avibase.bsc-eoc.org/
 
-Avibase is an extensive database information system about all birds of the world, containing over 17 million records about 10,000 species and 22,000 subspecies of birds, including distribution information, taxonomy, synonyms in several languages and more. Don’t have an API as far as I can tell, but outputs to a HTML table. 
+Avibase is an extensive database information system about all birds of the world, containing over 17 million records about 10,000 species and 22,000 subspecies of birds, including distribution information, taxonomy, synonyms in several languages and more. Doesn’t have an API as far as I can tell, but outputs to a HTML table. 
 
 
