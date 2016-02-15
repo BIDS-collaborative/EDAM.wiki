@@ -14,8 +14,10 @@ The Seabird Tracking Database - Tracking Ocean Wanderers - is the largest collec
 http://www.effechecka.org/ 
 
 The purpose of Effechecka is to create, save, export and follow checklists given specific spatial, taxonomic and trait constraints using data sources including, but not limited to, GBIF, iDigBioand EOL TraitBank. Exports to JSON, CSV, or using EOL API key. Returns animals in that region, along with occurrence count. 
+
 Data Format Table: 
-taxon name	taxon path	record count
+
+|taxon name|	taxon path|	record count|
 
 
 
@@ -23,8 +25,10 @@ taxon name	taxon path	record count
 http://www.worldbirdnames.org/ioc-lists/master-list-2/
 
 The IOC World Bird List is an open access resource of the international community of ornithologists. Our goal is to facilitate worldwide communication in ornithology and conservation based on an up-to-date classification of world birds and a set of English names that follows explicit guidelines for spelling and construction (Gill & Wright 2006). Doesn’t have GPS or spatial data. 
+
 Data Format Table:
-Rank	SP; Ext (†)	English name	Scientific Name	Breeding Range
+
+|Rank|	Extinct? (†)|	English name|	Scientific Name|	Breeding Range|
 
 
 
