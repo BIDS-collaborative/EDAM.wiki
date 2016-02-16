@@ -26,3 +26,7 @@ BIDS 2/16 12-1pm
   * Branch from gh-pages
   * Create interface skeleton (structure/css)
   * Determine what data to request/show
+
+### Tasks:
+* Prototype web tool
+* Look at API data to identify relevant fields
