@@ -17,12 +17,14 @@ Although at first sight the website interface and design isn't the most pleasing
 There are some information, including the location, common names, type, and lots of references. One interesting aspect of this database is that it tries to display pictures if possible of each species. The data can also be downloaded in Excel format, or tab-delimited format.
 
 ##3. Snake Database
+http://snakedatabase.org/pages/search.php
 My search for a generalized reptile-specific databases proved to be difficult; however, instead I found database in regards to _specific_ types of reptiles, one of which was the Snake Database. This website differs from other databases in that it requires the user to make the search through five categories: Superfamily, Family, Subfamily, Genus, and Species. The categories narrow down depending on the user's input from the previous category. The information the website provides is a little more user friendly, including information about first aid, bite, behavior, medical importance, etc, and does not seem like it is a database used for research purposes.
 ![](http://puu.sh/n9MWZ/2087a3823b.png)
 
 As the database is solely for learning about snakes, there are various other database that are specifically pertinent, including Snake Venom LD50 database, Venom Distribution, etc. Unfortunately there does not seem to be a way to download the dataset separately.
 
 ##4. EMYSystem
+http://emys.geo.orst.edu/
 The EMYSystem is an information repository supporting global turtle conservation. Its goal is to collect and provide current and historical data about turtle locations, and to help maintain the variety of turtles as part of the world's biodiversity. Similarly to the snake database, the EMYSystem database solely focuses on turtles, and has its turtle data on the "World Turtle Database". Unfortunately it does not contain much information about the turtles themselves.
 
 ##5. Other databases
