@@ -3,6 +3,7 @@ BIDS 2/16 12-1pm
 ### Agenda:
 * Review data sources
 * Look at sample API
+* Getting started
 
 
 
