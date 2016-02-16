@@ -7,18 +7,18 @@
 
      API Link: https://github.com/SeaAroundUs/sau-web-mt
 
-# Food and Agriculture Organization of the United Nations Fisheries and Aquaculture Department
+## Food and Agriculture Organization of the United Nations Fisheries and Aquaculture Department
 
      Website Link: http://www.fao.org/fishery/statistics/en
 
-# Fish Base
+## Fish Base
 FishBase is a global species database of fish species (specifically finfish).It is the largest and most extensively accessed online database on adult finfish on the web. Over time it has "evolved into a dynamic and versatile ecological tool" that is widely cited in scholarly publications.
 
      Website Link: http://www.fishbase.org/search.php
 
      API: http://www.deepspaceweb.com/fishbase/
 
-# USGS Nonindigenous Aquatic Species Database
+## USGS Nonindigenous Aquatic Species Database
 
 Welcome to the Nonindigenous Aquatic Species (NAS) information resource for the United States Geological Survey. Located at Gainesville, Florida, this site has been established as a central repository for spatially referenced biogeographic accounts of introduced aquatic species. The program provides scientific reports, online/realtime queries, spatial data sets, distribution maps, and general information. The data are made available for use by biologists, interagency groups, and the general public. The geographical coverage is the United States. 
 
@@ -28,7 +28,7 @@ Welcome to the Nonindigenous Aquatic Species (NAS) information resource for the 
 
      API: http://nas.er.usgs.gov/api/documentation.aspx
 
-# Ocean Biogeographic Information System USA
+## Ocean Biogeographic Information System USA
 OBIS-USA brings together marine biological occurrence data – recorded observations of identifiable marine species at a known time and place, collected primarily from U.S. Waters or with U.S. funding. Coordinated by the Core Science, Analytics, Synthesis, and Libraries (CSAS&L) Program of the United States Geological Survey (USGS), OBIS-USA, strives to meet national needs for access to marine data about the organisms and ecosystems.
 
 OBIS-USA is part of an international data sharing network (Ocean Biogeographic Information System, OBIS) coordinated by the Intergovernmental Oceanographic Commission, of UNESCO (United Nations Educational, Science and Cultural Organization International Oceanographic Data and Information Exchange. Federal coordination is done in collaboration with the participants of the ad hoc Biodiversity working group organized under the Interagency Working Group on Ocean Partnerships Subcommittee on Ocean Science and Technology.
@@ -41,26 +41,26 @@ The data contained in OBIS-USA may be used in two different ways. First, using t
 
     Data Management: http://www.usgs.gov/datamanagement/share/usgscatalogs.php
 
-# Bold Systems
+## Bold Systems
 The Barcode of Life Data Systems is designed to support the generation and application of DNA barcode data. The platform consists of four main modules: a data portal, a database of barcode clusters, an educational portal, and a data collection workbench.
 
     Website: http://boldsystems.org/
 
     Database: http://boldsystems.org/index.php/databases
 
-# ITIS Integrated Taxonomic Information System
+##  ITIS Integrated Taxonomic Information System
 
     Website: http://www.itis.gov/
 
     DataBase: http://www.itis.gov/access.html
 
-# Global BioDiversity Information Facility 
+## Global BioDiversity Information Facility 
 
    Website: http://www.gbif.org/
 
    Data Sets: http://www.gbif.org/dataset
 
-# EOL: Encyclopedia of Life
+##  EOL: Encyclopedia of Life
 Global access to knowledge about life on Earth
 
    Website: http://www.eol.org/
