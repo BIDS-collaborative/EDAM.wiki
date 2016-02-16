@@ -16,8 +16,12 @@ Please feel free to add pages, make updates and correct stuff. All pages are und
 Jorrit Poelen | @jhpoelen | freelance software engineer building open tools for open data 
 Jonathan Wang | @jonathanwang017 | junior studying CS / Stats 
 Nisreen Hejab| @nhejab | Ph.D student in Biophysics/Structural Biology
-Carlo Liquido | @koalaboy808 | Graduate student in School of Information
 Vedant Saran | @vedants | Freshman studying EE/CS
+Jong Ha Lee | @leyldy | 
+Calvin Dong | @calvind777 |
+Roy/Jin Zhao Hong | @jinzhaohong |
+Numfah | @numfah23 |
+Carlo Liquido | @koalaboy808 | Graduate student in School of Information
 Jong-kai Yang | @GitOnion | Graduate student at School of Information
 Tong Zhang | @tongzhang1995 | junior studying Industrial Engineering and Operation Research
 
