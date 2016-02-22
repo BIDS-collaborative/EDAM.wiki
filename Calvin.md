@@ -1,3 +1,6 @@
+# **Week 2**
+Made a new javascript file to query inaturalist api for puma concolor. turned out that the default setting for getting that data was only 20 observations, and you could only get one page at a time (and no more than 100 total). ended up creating a for loop to loop through all pages 1-100, with 200 observations per page, and recording all of that data (hopefully no species has 20000 observations so this should be fine). currently really slow but i'm going to make it more efficient soon. currently only has latitude and longitude in the cleaned data since inaturalist doesnt provide detailed taxonomic information for it's observations (though presumably each one is the same species). 
+# **Week 1**
 http://www.compadre-db.org/Data/Comadre
 
 Data in R, contains digitized data from various sources of literature on species data and it’s distributions around the globe. 
