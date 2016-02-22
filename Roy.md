@@ -1,3 +1,6 @@
+# Page Skeleton and Input/Output(2/17-2/23)
+Researched about Javascript/HTML/CSS technologies that can be used to construct the web skeleton. Spend large amount of time looking over Javascript technologies such as AngularJS and learning about its framework. Wrote some initial structural of the website(build the AngularJS framework into the HTML). Researching on how to effectively display input(JSON file) into tables by using AngularJS
+
 # Fish Databases(2/9-2/16):
 ## UBC Fisheries Centre
    The UBC Fisheries Centre, located at the University of British Columbia, promotes multidisciplinary study of aquatic ecosystems and broad-based collaboration with maritime communities, government, NGOs and other partners. The UBC Fisheries Centre is the focal point for development of the widely used Ecopath with Ecosim approach and software. It is also a member of the FishBase Consortium.
