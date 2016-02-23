@@ -16,7 +16,6 @@ BIDS 2/23 12-1pm
   - create data models/reusable code
   - standardize data
   - location by country
-
 - web tool
   - input field
   - promises/async
