@@ -17,7 +17,7 @@ Jorrit Poelen | @jhpoelen | freelance software engineer building open tools for 
 Jonathan Wang | @jonathanwang017 | junior studying CS / Stats 
 Nisreen Hejab| @nhejab | Ph.D student in Biophysics/Structural Biology
 Vedant Saran | @vedants | Freshman studying EE/CS
-Jong Ha Lee | @leyldy | 
+Jong Ha Lee | @leyldy | Sophomore studying Stats/Econ
 Calvin Dong | @calvind777 |
 Roy/Jin Zhao Hong | @jinzhaohong |
 Numfah | @numfah23 |
