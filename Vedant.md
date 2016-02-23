@@ -1,4 +1,8 @@
-#Bird Database List: 
+#Week 2: 
+##Progress Report
+Installed, read about,and walked through tutorials for Angular.JS. Worked with Roy to build a sample front end interface. We managed to create a HTML table and populate it dynamically with Angular. We also worked on using the JSON returned by the API call instead of some dummy data. 
+
+#Week 1 (Bird Database List): 
 ##eBird
 http://ebird.org/
 
