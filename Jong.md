@@ -1,6 +1,7 @@
 #[02/16 - 02/23] iDigBio Data Scraping and Cleaning
 - Used POST instead of GET method (returned more/better results).  
 - Created iDigBio.js file that contains code to extract data from iDigBio API, and what data we are extracting
+- New index.html file that uses iDigBio.js as src script
 - Small problem: Could not use colon (:) in trying to get source because the source code was data.items[i].data.dcterms:bibliographicCitation but colons weren't allowed in JS
 - Could possibly use iDigBio Download API (but looks like it's still primitive)
 
