@@ -11,6 +11,12 @@ BIDS 2/23 12-1pm
   - angular
   - comment code!
 
+### Relevant Data
+- common name
+- higher taxa
+- location by country
+- references/sightings (uniqueness)
+
 ### Tasks
 - add bio info to wiki front page
 - reorganize progress pages
