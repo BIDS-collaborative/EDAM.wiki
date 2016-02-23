@@ -12,6 +12,8 @@ BIDS 2/23 12-1pm
   - comment code!
 
 ### Tasks
+- add bio info to wiki front page
+- reorganize progress pages
 - data
   - create data models/reusable code
   - standardize data
