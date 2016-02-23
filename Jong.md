@@ -1,4 +1,16 @@
-#Preliminary Database Research for Reptile Biodiversity Data
+#[02/16 - 02/23] iDigBio Data Scraping and Cleaning
+- Used POST instead of GET method (returned more/better results).  
+- Created iDigBio.js file that contains code to extract data from iDigBio API, and what data we are extracting
+- Small problem: Could not use colon (:) in trying to get source because the source code was data.items[i].data.dcterms:bibliographicCitation but colons weren't allowed in JS
+- Could possibly use iDigBio Download API (but looks like it's still primitive)
+
+Important links:  
+[iDigBio Search API Home Page](https://github.com/iDigBio/idigbio-search-api)
+[Index Fields](https://github.com/iDigBio/idigbio-search-api/wiki/Index-Fields#record-query-fields)
+[iDigBio Download API](https://www.idigbio.org/wiki/index.php/IDigBio_Download_API)
+
+
+#[02/09 - 02/16] Preliminary Database Research for Reptile Biodiversity Data
 
 ##1. Global Biodiversity Information Facility (GBIF)
 [Preliminary Search Query "Reptiles"](http://www.gbif.org/species/search?q=&dataset_key=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxon_key=358)
