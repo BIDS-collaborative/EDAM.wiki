@@ -5,9 +5,9 @@
 - Could possibly use iDigBio Download API (but looks like it's still primitive)
 
 Important links:  
-[iDigBio Search API Home Page](https://github.com/iDigBio/idigbio-search-api)
-[Index Fields](https://github.com/iDigBio/idigbio-search-api/wiki/Index-Fields#record-query-fields)
-[iDigBio Download API](https://www.idigbio.org/wiki/index.php/IDigBio_Download_API)
+[iDigBio Search API Home Page](https://github.com/iDigBio/idigbio-search-api)  
+[Index Fields](https://github.com/iDigBio/idigbio-search-api/wiki/Index-Fields#record-query-fields)  
+[iDigBio Download API](https://www.idigbio.org/wiki/index.php/IDigBio_Download_API)  
 
 
 #[02/09 - 02/16] Preliminary Database Research for Reptile Biodiversity Data
