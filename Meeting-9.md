@@ -20,7 +20,7 @@ BIDS 2/23 12-1pm
 ### Tasks
 - add bio info to wiki front page
 - reorganize progress pages
-- name branches - \<name\>__<task>
+- name branches - \<name\>__\<task\>
 - data
   - create data models/reusable code
   - standardize data
