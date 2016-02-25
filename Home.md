@@ -20,7 +20,7 @@ Vedant Saran | @vedants | Freshman studying EE/CS
 Jong Ha Lee | @leyldy | Sophomore studying Stats/Econ
 Calvin Dong | @calvind777 |
 Roy/Jin Zhao Hong | @jinzhaohong |
-Numfah | @numfah23 |
+Numfah | @numfah23 | Senior studying Biology / CS
 Carlo Liquido | @koalaboy808 | Graduate student in School of Information
 Jong-kai Yang | @GitOnion | Graduate student at School of Information
 Tong Zhang | @tongzhang1995 | junior studying Industrial Engineering and Operation Research
