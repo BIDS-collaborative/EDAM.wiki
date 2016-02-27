@@ -19,7 +19,7 @@ Nisreen Hejab| @nhejab | Ph.D student in Biophysics/Structural Biology
 Vedant Saran | @vedants | Freshman studying EE/CS
 Jong Ha Lee | @leyldy | Sophomore studying Stats/Econ
 Calvin Dong | @calvind777 |
-Roy/Jin Zhao Hong | @jinzhaohong |
+Roy/Jin Zhao Hong | @jinzhaohong |Sophomore studying CS/Econ
 Numfah | @numfah23 | Senior studying Biology / CS
 Carlo Liquido | @koalaboy808 | Graduate student in School of Information
 Jong-kai Yang | @GitOnion | Graduate student at School of Information
