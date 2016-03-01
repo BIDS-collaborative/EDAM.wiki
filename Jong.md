@@ -1,3 +1,8 @@
+#[02/24 - 03/01] iDigBio General Data
+- Created General data object based on all observations resulting from query.  
+- Implemented new functions (mode, and find_unique) to find most common scientific name, and aggregate all common names and countries.  
+- Could use functions for other APIs as well
+- General Data could now be used to be displayed on the webpage, instead of all observations.
 #[02/16 - 02/23] iDigBio Data Scraping and Cleaning
 - Used POST instead of GET method (returned more/better results).  
 - Created iDigBio.js file that contains code to extract data from iDigBio API, and what data we are extracting
