@@ -1,3 +1,9 @@
+# **Week 3**
+Managed to get the http request headers from jquery after a bunch of fiddling around with asynchronous calls. Am going to implement a loop so that it only loops as many times as is necessary to get the number of observations (which is in one of the http response headers). Also implemented the google maps API to get country. It works, but only for some observations because it goes over the rate limit for the API. Currently trying to see if there's some way around this, but the API works, the country that the lat/lon falls into is one of the attributes in the returned maps objects.
+
+
+
+
 # **Week 2**
 Made a new javascript file to query inaturalist api for puma concolor. turned out that the default setting for getting that data was only 20 observations, and you could only get one page at a time (and no more than 100 total). ended up creating a for loop to loop through all pages 1-100, with 200 observations per page, and recording all of that data (hopefully no species has 20000 observations so this should be fine). currently really slow but i'm going to make it more efficient soon. currently only has latitude and longitude in the cleaned data since inaturalist doesnt provide detailed taxonomic information for it's observations (though presumably each one is the same species). 
 # **Week 1**
