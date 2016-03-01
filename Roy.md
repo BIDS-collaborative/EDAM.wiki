@@ -1,3 +1,6 @@
+# Website Design, Display Data, Input/Output(2/24-2/29)
+Added the API pulls designed by Calvin, numfah, and Jong Ha Lee into the Website. Solved the asynchronous issue by researching on Angular JS platform and utilize http call to resolve the issue (which implemented promise()) Re-structure the javascript code of the website to make it more organized and scalable. Added Input field as a database searching tool. Added CSS to the website as well as designed the webpage to make it look nicer. Issue to solve: Numfah's API pull doesn't work on Chrome, and since I don't use MAC, I can't test it on Safari. Need to find a way to fetch the data from her API call. Issue to solve: Add more functionality to the website. Currently the website should fulfill the goal of the 1st iteration.
+
 # Page Skeleton and Input/Output(2/17-2/23)
 Researched about Javascript/HTML/CSS technologies that can be used to construct the web skeleton. Spend large amount of time looking over Javascript technologies such as AngularJS and learning about its framework. Wrote some initial structural of the website(build the AngularJS framework into the HTML). Researching on how to effectively display input(JSON file) into tables by using AngularJS
 
