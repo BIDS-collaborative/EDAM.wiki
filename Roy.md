@@ -1,3 +1,6 @@
+# Website Design, Display Data, Input/Output(3/1-3/8)
+Restructured the code to separate the javascript files to maintain modularity and scalability. Updated the newest API pulls into the website. Working on a bug that caused by too many http requests which prevent us from making asynchronous API calls. Also working on displaying the table from the search query. Still need to research on more angular JS, JS, and HTML tools to achieve this.
+
 # Website Design, Display Data, Input/Output(2/24-2/29)
 Added the API pulls designed by Calvin, numfah, and Jong Ha Lee into the Website. Solved the asynchronous issue by researching on Angular JS platform and utilize http call to resolve the issue (which implemented promise()) Re-structure the javascript code of the website to make it more organized and scalable. Added Input field as a database searching tool. Added CSS to the website as well as designed the webpage to make it look nicer. Issue to solve: Numfah's API pull doesn't work on Chrome, and since I don't use MAC, I can't test it on Safari. Need to find a way to fetch the data from her API call. Issue to solve: Add more functionality to the website. Currently the website should fulfill the goal of the 1st iteration.
 
