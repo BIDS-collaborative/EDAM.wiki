@@ -1,3 +1,6 @@
+# **Week 4**
+Started work on EOL database, data is in a bad format but may still be usable, more an online encyclopedia than a database. Changed inaturalist API to return a promise, which can be later used by front end to call functions on success. Modified from a synchronous request. 
+
 # **Week 3**
 Managed to get the http request headers from jquery after a bunch of fiddling around with asynchronous calls. Am going to implement a loop so that it only loops as many times as is necessary to get the number of observations (which is in one of the http response headers). Also implemented the google maps API to get country. It works, but only for some observations because it goes over the rate limit for the API. Currently trying to see if there's some way around this, but the API works, the country that the lat/lon falls into is one of the attributes in the returned maps objects.
 
