@@ -1,5 +1,9 @@
-#Week 2: 
+#Week 3: 
 ##Progress Report
+#Week 3: 
+Worked with Roy to integrate APIs for searching GBIF and iDigBio. Researched and implemented promises to solve the asynchronous request issue. Search still not working as desired. 
+#Week 2: 
+
 Installed, read about,and walked through tutorials for Angular.JS. Worked with Roy to build a sample front end interface. We managed to create a HTML table and populate it dynamically with Angular. We also worked on using the JSON returned by the API call instead of some dummy data. 
 
 #Week 1 
