@@ -1,4 +1,4 @@
-# Week 5 (3/15/16): Looking for more Databases
+# Week 5 (3/15/16): More Databases
 
 ## VertNet  
 [http://vertnet.org/](http://vertnet.org/)  
@@ -15,6 +15,8 @@ API call example for _Puma concolor_:
 2) input = a single TSN, output = location by country or null (needs to be repeated for each TSN)  
 [http://www.itis.gov/ITISWebService/jsonservice/getGeographicDivisionsFromTSN?tsn=552479](http://www.itis.gov/ITISWebService/jsonservice/getGeographicDivisionsFromTSN?tsn=552479)  
 Summary: Requires multiple ajax calls (1 to get all the TSNs, and more to search for location of each data entry).  
+
+
 
 # Week 4 (3/8/16): Writing Search Function
 I added 2 new javascript files, api_species+_function.js and api_gbif_function.js, which contain a search function for the Species+ and GBIF APIs, respectively. The Species+ API data has a field total_entries, which I used to determine whether the search completed successfully or not. In the case that total_entries is not zero, the function, which waits until the ajax call is done and dfd is resolved, returns the data. In the case that the search found no results, the function returns null. For the GBIF API, initially I had filtered out entries that had inaturalist as a source as well as manually told it to loop through the first 50 pages and have 300 entries per page (couldn't find the total number of entries anywhere in the response headers). So for simplicity, I decided to only extract the species and taxonomy data from the first entry of the first page for now, since all the results are just going to be identical. The rest of the function works the same way the Species+ API does (either returns an object with the species and taxonomy or null).  
