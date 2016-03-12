@@ -1,15 +1,15 @@
 # Week 5 (3/15/16): More Databases
 
 ## VertNet  
-[http://vertnet.org/](http://vertnet.org/) 
-Summary: Only has vertebrates, but pulls data from FishNet, MaNIS, HerpNET, and ORNIS (main databases for fish, mammals, amphibians and reptiles, and birds).   
+[http://vertnet.org/](http://vertnet.org/)  
+**Summary**: Only has vertebrates, but pulls data from FishNet, MaNIS, HerpNET, and ORNIS (main databases for fish, mammals, amphibians and reptiles, and birds).   
 API: [https://github.com/VertNet/webapp/wiki/Introduction-to-the-VertNet-API](https://github.com/VertNet/webapp/wiki/Introduction-to-the-VertNet-API)  
 API call example for _Puma concolor_: [http://api.vertnet-portal.appspot.com/api/search?q={"q":"genus:puma specificepithet:concolor"}](http://api.vertnet-portal.appspot.com/api/search?q={"q":"genus:puma specificepithet:concolor"})  
     
 
 ## Integrated Taxonomic Information System (ITIS)  
 [http://www.itis.gov/](http://www.itis.gov/)  
-Summary: Requires multiple ajax calls (1 to get all the TSNs, and more to search for location of each data entry).  
+**Summary**: Requires multiple ajax calls (1 to get all the TSNs, and more to search for location of each data entry).  
 API: [http://www.itis.gov/ws_description.html](http://www.itis.gov/ws_description.html)  
 API call example for _Puma concolor_:  
 1) input = common name, output = extracted list of TSNs (taxon serial number)  
