@@ -14,7 +14,7 @@ API: [http://www.itis.gov/ws_description.html](http://www.itis.gov/ws_descriptio
 API call example for _Puma concolor_:  
 1) input = common name, output = extracted list of TSNs (taxon serial number)  
 [http://www.itis.gov/ITISWebService/jsonservice/getITISTermsFromCommonName?srchKey=Puma concolor](http://www.itis.gov/ITISWebService/jsonservice/getITISTermsFromCommonName?srchKey=Puma concolor)  
-2) input = a single TSN, output = location by country or null (needs to be repeated for each TSN)  
+2) input = a single TSN, output = location by continent(s) or null (needs to be repeated for each TSN)  
 [http://www.itis.gov/ITISWebService/jsonservice/getGeographicDivisionsFromTSN?tsn=552479](http://www.itis.gov/ITISWebService/jsonservice/getGeographicDivisionsFromTSN?tsn=552479)  
 
 
