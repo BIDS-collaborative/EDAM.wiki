@@ -1,7 +1,7 @@
 #[03/09-03/14] New Databases
 - Note: Is this similar to what we are trying to do? http://www.catalogueoflife.org/
 - IUCN Red List: http://apiv3.iucnredlist.org/api/v3/docs a comprehensive biodiversity database, but also shows whether species is endangered or not. Waiting for API Key at the moment, but used a sample on listed on website.
-- BOLD Systems API: Problem - Returns TSV or XML file; so convert TSV to JSON using another function
+- BOLD Systems API: Problem - Returns TSV or XML file; so convert TSV to JSON using another function; still working in progress  
 - http://www.programmableweb.com/news/101-biology-apis-biocatalogue-biogrid-and-synergizer/2013/10/22 A bunch of biological APIs (can't determine whether one is better or not).
 
 #[03/02 - 03/08] iDigBio Specie exists dictionary
