@@ -1,3 +1,6 @@
+#[03/02 - 03/08] iDigBio Specie exists dictionary
+- Used "mode" function created before to return most common scientific name and taxon if specie exists
+- Modified it to be asychronous calls
 #[02/24 - 03/01] iDigBio General Data
 - Created General data object based on all observations resulting from query.  
 - Implemented new functions (mode, and find_unique) to find most common scientific name, and aggregate all common names and countries.  
