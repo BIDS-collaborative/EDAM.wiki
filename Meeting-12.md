@@ -5,6 +5,12 @@
 - work session
   - integrate search functions into client
 
+### Database Resources
+- IUCN
+- BOLD
+- Vertnet
+- NAS
+
 ### Phase 1 Breakdown
 - search for species existence
   - determine whether species exists in database
