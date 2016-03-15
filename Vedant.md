@@ -1,9 +1,11 @@
-#Week 3: 
 ##Progress Report
+#Week 5:
+Interdependence and coupling between  database specific retrieval functions and front end table population became too high, so we decided to start from scratch. Built a simple search module, with empty placeholder retrieval functions for each database. Got rid of the extraneous CSS and Bootstrap as well. 
+#Week 4: 
+Continued trying to integrate the databases with the front end table. Ran into some issues with stacking promises with for loops. Restructured project files for greater clarity and modularity. 
 #Week 3: 
 Worked with Roy to integrate APIs for searching GBIF and iDigBio. Researched and implemented promises to solve the asynchronous request issue. Search still not working as desired. 
 #Week 2: 
-
 Installed, read about,and walked through tutorials for Angular.JS. Worked with Roy to build a sample front end interface. We managed to create a HTML table and populate it dynamically with Angular. We also worked on using the JSON returned by the API call instead of some dummy data. 
 
 #Week 1 
