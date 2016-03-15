@@ -12,10 +12,9 @@
 - goal: complete part 1 of database search 
 
 ### Database Resources
-- IUCN
-- BOLD
-- Vertnet
-- NAS
+- IUCN - need key
+- BOLD - convert from XML
+- NAS - aquatic species
 
 ### Intended Structure
 gh-pages:  
