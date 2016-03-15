@@ -14,6 +14,7 @@
 ### Database Resources
 - IUCN - need key
 - BOLD - convert from XML
+- ~Vertnet~ - cross origin
 - NAS - aquatic species
 
 ### Intended Structure
