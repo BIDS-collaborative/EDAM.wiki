@@ -1,3 +1,6 @@
+#Table Design, Display Data, Join multiple databases
+Redesign the entire website by implementing the searching functionality that allow user to search the keyword based on species. Then, the javascript will attempt to search multiple databases based on this search keyword and pull all the results into a joint table. The table is displayed as a search result. Current issue involve fixing the asynchronous issue(since the website was redesigned, need to choose between Angular JS http calls or ajax promise). Both http call and ajax promise involves restructure the code for API pulls. 
+
 # Website Design, Display Data, Input/Output(3/1-3/8)
 Restructured the code to separate the javascript files to maintain modularity and scalability. Updated the newest API pulls into the website. Working on a bug that caused by too many http requests which prevent us from making asynchronous API calls. Also working on displaying the table from the search query. Still need to research on more angular JS, JS, and HTML tools to achieve this.
 
