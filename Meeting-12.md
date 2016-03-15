@@ -23,7 +23,7 @@ gh-pages:
 - js/  
   - API  
     - idigBio.js  
-    - ..  
+    - .. (provide access to searchFunction)  
   - client  
     - controller.js  
     - ui.js  
