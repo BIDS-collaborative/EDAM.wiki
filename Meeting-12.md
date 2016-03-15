@@ -24,6 +24,7 @@ gh-pages:
 - js/  
   - API  
     - idigBio.js  
+    - gbif.js
     - .. (provide access to searchFunction)  
   - client  
     - controller.js  
