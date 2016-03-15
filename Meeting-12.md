@@ -5,6 +5,12 @@
 - work session
   - integrate search functions into client
 
+### Progress
+- client looks fine
+  - starting to integrate APIs
+- begin work on new API search functions
+- goal: complete part 1 of database search 
+
 ### Database Resources
 - IUCN
 - BOLD
