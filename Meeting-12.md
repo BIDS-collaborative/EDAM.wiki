@@ -13,15 +13,15 @@
 
 ### Intended Structure
 gh-pages  
-+-- index.html
-+-- css/
-+-- js/
-|   +-- API
-|   |   +-- idigBio.js
-|   |   +-- ..
-|   +-- client
-|   |   +-- controller.js
-|   |   +-- ui.js
++-- index.html  
++-- css/  
++-- js/  
+|   +-- API  
+|   |   +-- idigBio.js  
+|   |   +-- ..  
+|   +-- client  
+|   |   +-- controller.js  
+|   |   +-- ui.js  
 
 ### Phase 1 Breakdown
 - search for species existence
