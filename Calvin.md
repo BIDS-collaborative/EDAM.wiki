@@ -1,3 +1,6 @@
+# **Week 5**
+Fixed inaturalist API for one get request, but can only return count (no location). EOL has no observation data, not useful. 
+
 # **Week 4**
 Started work on EOL database, data is in a bad format but may still be usable, more an online encyclopedia than a database. Changed inaturalist API to return a promise, which can be later used by front end to call functions on success. Modified from a synchronous request. 
 
