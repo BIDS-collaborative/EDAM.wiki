@@ -1,3 +1,6 @@
+#Web Skeleton(3/15-3/29)
+Restructured the Web skeleton so that it is easier to maintain. All the API calls are stored separately as different JS files in the APIs folder, and client side is stored in the client folder. Next step is to work with Vedant to integrate the API calls (resolve the asynchronous issue).
+
 #Table Design, Display Data, Join multiple databases(3/8-3/15)
 Redesign the entire website by implementing the searching functionality that allow user to search the keyword based on species. Then, the javascript will attempt to search multiple databases based on this search keyword and pull all the results into a joint table. The table is displayed as a search result. Current issue involve fixing the asynchronous issue(since the website was redesigned, need to choose between Angular JS http calls or ajax promise). Both http call and ajax promise involves restructure the code for API pulls. 
 
