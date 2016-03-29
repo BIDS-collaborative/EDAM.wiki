@@ -1,7 +1,8 @@
 3/29 12-1 BIDS
 
 ### Agenda
-- programming disucssion
+- programming discussion
   - async returns
   - using jquery
   - redundant code
+- search by common name (if search is empty, try common name)
