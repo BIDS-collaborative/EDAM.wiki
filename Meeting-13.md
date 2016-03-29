@@ -7,3 +7,5 @@
   - redundant code
 - search by common name 
   - if search is empty, try common name
+- get occurrence count information
+- finding more databases
