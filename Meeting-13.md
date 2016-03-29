@@ -5,4 +5,5 @@
   - async returns
   - using jquery
   - redundant code
-- search by common name (if search is empty, try common name)
+- search by common name 
+  - if search is empty, try common name
