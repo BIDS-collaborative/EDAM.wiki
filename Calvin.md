@@ -1,3 +1,5 @@
+# **Week 6-7**
+Made iNaturalist API fully asynchronous, got API key for IUCN and made a function that returns taxon data if there are results in the database. Still waiting on the marine species guy to give me an API key
 # **Week 5**
 Fixed inaturalist API for one get request, but can only return count (no location). EOL has no observation data, not useful. 
 
