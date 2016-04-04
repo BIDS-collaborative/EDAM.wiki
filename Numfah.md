@@ -1,3 +1,7 @@
+# Week 7 (4/5/16): GBIF Get Count Function
+GBIF has a /occurrence/count GET method that I was trying to use last time (because it supports searching the number of records in a specific country). However, scientificName or the simple search parameter q isn't supported. Searching by taxonKey would have also worked, but that would require an additional API call to extract the taxonKey from the scientific name. So I decided to just use the same occurrence/search?scientificName GET method as the other GBIF API function for returning taxonomy since there is already a count provided. I fixed the formatting and removed unnecessary redundant parts from the last version. In the future, if we need to search the count by country, we should consider switching to the /occurrence/count GET method.  
+
+
 # Week 6 (3/29/16): Other Databases and GBIF Functions
 I looked into the other databases from last week, and found that none of them seem to be potential databases: VertNet gives location by continent instead of by country. ITIS requires multiple AJAX calls, which we don't want. BOLD has the same cross-origin restriction as Species+ and also provides the data in XML format instead of JSON.  
 
