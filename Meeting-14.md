@@ -1,0 +1,12 @@
+BIDS 4/5 12-1
+
+### Agenda
+- review progress
+- work session
+
+### Tasks
+- implement search by location
+  - new function takes in query + location
+- clean up results table 
+  - common name
+  - taxonomy format
