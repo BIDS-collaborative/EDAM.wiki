@@ -6,7 +6,6 @@
   * [[Completeness Metric]]
   * [[EDAM Proposal (obsolete)]]
 * [[Meeting Notes]]
-  * [[Notes Template]]
   * [[Meeting 2 (9/22) | Meeting 2]]
   * [[Meeting 3 (10/9) | Meeting 3]]
   * [[Meeting 4 (10/23) | Meeting 4]]
