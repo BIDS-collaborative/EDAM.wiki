@@ -1,3 +1,5 @@
+#Species Count(3/29-4/5)
+Integrated the species count for the databases: idigbio and gbif. Added the species count column in the query result table.
 #Web Skeleton(3/15-3/29)
 Restructured the Web skeleton so that it is easier to maintain. All the API calls are stored separately as different JS files in the APIs folder, and client side is stored in the client folder. Next step is to work with Vedant to integrate the API calls (resolve the asynchronous issue).
 
