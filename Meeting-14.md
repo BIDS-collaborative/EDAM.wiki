@@ -10,3 +10,7 @@ BIDS 4/5 12-1
 - clean up results table 
   - common name
   - taxonomy format
+
+### Additional Features
+- autocomplete for species (gbif api) and location
+- dynamic background based on search
