@@ -1,3 +1,8 @@
+#[03/30 - 04/04] Occurrence Count  
+- New branch jong_gh created  
+- Occurrence count added when specie searched  
+- Testing country occurrence count as well in testing folder idigbioAPI_test.js  
+
 #[03/09-03/14] New Databases
 - Note: Is this similar to what we are trying to do? http://www.catalogueoflife.org/
 - IUCN Red List: http://apiv3.iucnredlist.org/api/v3/docs a comprehensive biodiversity database, but also shows whether species is endangered or not. Waiting for API Key at the moment, but used a sample on listed on website.
