@@ -1,3 +1,5 @@
+# **Week 8**
+Made count functions for IUCN and iNaturalist 
 # **Week 6-7**
 Made iNaturalist API fully asynchronous, got API key for IUCN and made a function that returns taxon data if there are results in the database. Still waiting on the marine species guy to give me an API key
 # **Week 5**
