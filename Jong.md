@@ -1,3 +1,9 @@
+#[04/05 - 04/11] Country Location Search
+- Integrated country search function as well  
+- Redundant code between the two search functions (one with, one without) so combining together
+- Next week: Integrate search function into one, get common name
+- Look into if cases matter or not in search query fields
+
 #[03/30 - 04/04] Occurrence Count  
 - New branch jong_gh created  
 - Occurrence count added when specie searched  
