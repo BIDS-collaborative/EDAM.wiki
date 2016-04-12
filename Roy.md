@@ -1,3 +1,5 @@
+#Search by Country and Autocomplete(4/5 - 4/12)
+Added a new search field that allows users to input country filters. Modified the web skeleton and data structures to account for this change. In addition, integrated new API requests based on country. Add autocomplete feature to the input by using JQueryUI. Work with Vedant to figure out what API to use as source for the autocomplete.
 #Species Count(3/29-4/5)
 Integrated the species count for the databases: idigbio and gbif. Added the species count column in the query result table.
 #Web Skeleton(3/15-3/29)
