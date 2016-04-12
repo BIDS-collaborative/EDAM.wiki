@@ -8,5 +8,5 @@ BIDS 4/12 12-1
 - common name/taxonomy above table (eliminate redundant info)
 - show all db (instead of just ones with results)
 - autocomplete species/location
-  - clean country name
+  - angucomplete-alt to work with angular model
 - dynamic bg based on search
