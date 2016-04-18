@@ -1,3 +1,9 @@
+# Week 9 (4/19/16): getCountryCode Function
+To improve the previous getCountryCode function (used to be a dictionary that was manually put in), I looked into different packages that could return the 2 letter country code from a country name in a better way. Found that the Country Name Full Text on [REST Countries](https://restcountries.eu/) seemed to work pretty well. However, we decided that the autofill can actually take care of the 2 letter country code input, so this may not be needed.
+
+# Week 8 (4/12/16): GBIF Get Count with Location
+Implemented the search_gbif_location function that gives the count for a country. Since GBIF's /occurrence/count GET method takes in a taxonKey and a 2 letter country code as input, I made an API call to extract the taxonKey from the scientific name as well as wrote an additional function that returns the iso 3166-1 alpha-2 letter country code from the country name. Currently, the getCountryCode function looks up the country name in a dictionary that I manually put in, so it only works if the first letter of the country name is capitalized.
+
 # Week 7 (4/5/16): GBIF Get Count Function
 GBIF has a /occurrence/count GET method that I was trying to use last time (because it supports searching the number of records in a specific country). However, scientificName or the simple search parameter q isn't supported. Searching by taxonKey would have also worked, but that would require an additional API call to extract the taxonKey from the scientific name. So I decided to just use the same occurrence/search?scientificName GET method as the other GBIF API function for returning taxonomy since there is already a count provided. I fixed the formatting and removed unnecessary redundant parts from the last version. In the future, if we need to search the count by country, we should consider switching to the /occurrence/count GET method.  
 
