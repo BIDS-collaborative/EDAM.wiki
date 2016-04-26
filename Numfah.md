@@ -1,3 +1,6 @@
+# Week 10 (4/26/16): GBIF/IUCN Get Common Name and Taxonomy
+Wrote a function to extract common name and taxonomy with a search query (genus species) as input from GBIF and IUCN, separately. The getCommonNameTaxonomy for GBIF involves an API call to retrieve the taxonKey, then a search for common names using the taxonKey. I used a set to store the common names, already filtered to keep only those in English, so that there will be no repetitive common names. Currently, capitalization of first letter and lower case first letter of the same word are still considered different. However, this is not a problem because we decided to use the getCommonNameTaxonomy for IUCN which is much cleaner. The IUCN function requires only 1 API call and returns 1 main common name, which is enough for our purposes.
+
 # Week 9 (4/19/16): getCountryCode Function
 To improve the previous getCountryCode function (used to be a dictionary that was manually put in), I looked into different packages that could return the 2 letter country code from a country name in a better way. Found that the Country Name Full Text on [REST Countries](https://restcountries.eu/) seemed to work pretty well. However, we decided that the autofill can actually take care of the 2 letter country code input, so this may not be needed.
 
