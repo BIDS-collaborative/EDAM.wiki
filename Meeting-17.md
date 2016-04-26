@@ -7,7 +7,8 @@ BIDS 4/26 12-1
 - get occurrence information from databases
 
 ### Presentation
-[Presentation Slides](https://docs.google.com/presentation/d/1jaTIYnbW9KH-zFkg_kuaspAnMZJr2F8bJvNNB8Vopnw/edit?usp=sharing)
+- [Presentation Slides](https://docs.google.com/presentation/d/1jaTIYnbW9KH-zFkg_kuaspAnMZJr2F8bJvNNB8Vopnw/edit?usp=sharing)
+- BIDS Monday 5/2 2pm
 
 ### Feedback
 - expectations of project
