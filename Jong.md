@@ -1,3 +1,12 @@
+#[04/19 - 04/25] Updating Slides + Functions
+- Waiting for Roy in his front-end database UI to make modifications
+  - Currently missing scientificname, count, and database for idigbio_commonname_taxon function, but Roy said to wait
+- Updated slides accordingly from the link from gitter: [BIDS PPT Slides](https://docs.google.com/presentation/d/1jaTIYnbW9KH-zFkg_kuaspAnMZJr2F8bJvNNB8Vopnw/edit?usp=sharing)
+
+#[04/12 - 04/18] Separate function for CommonName and Taxonomy
+- Created a new function that returned commonname and taxonomy based on the scientific name query
+- Also updated search_idigbio_location function so that location could be an optional parameter, with default = ""
+
 #[04/05 - 04/11] Country Location Search
 - Integrated country search function as well  
 - Redundant code between the two search functions (one with, one without) so combining together
