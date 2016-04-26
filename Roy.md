@@ -1,3 +1,8 @@
+#Added Common Name Search and Removed Image(4/20 - 4/26)
+Implemented the common name search functionality by using API pulls from IUCN. In addition, condense the taxonomy field by
+only using results from the IUCN. Deleted the image search and background image. Missing Autocomplete. 
+#Added NAS Database and image(4/13 - 4/19)
+Inculded the NAS database, but the database has API call issues. 
 #Search by Country and Autocomplete(4/5 - 4/12)
 Added a new search field that allows users to input country filters. Modified the web skeleton and data structures to account for this change. In addition, integrated new API requests based on country. Add autocomplete feature to the input by using JQueryUI. Work with Vedant to figure out what API to use as source for the autocomplete.
 #Species Count(3/29-4/5)
