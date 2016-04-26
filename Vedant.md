@@ -1,9 +1,14 @@
 ##Progress Report
-#Week 10: Integrated angucomplete with the location search. 
-#Week 9: Completed autcomplete feature, however, the field doesn't update on selection of dropdown. Started looking into the documentation for the angucomplete directive as a possible alternative. 
-#Week 8: Started working on autocomplete. Started looking into GBIF's search API and JQuery UI's autocomplete library. 
-#Week 7: Worked with Roy on adding a new search field for filtering by location, most probably at the country level. This is the most precise bounding area that is common to all the databases we're currently looking at. 
-#Week 6: : Integrated some of the databases with the front end.  
+#Week 10: 
+Integrated angucomplete with the location search. 
+#Week 9: 
+Completed autcomplete feature, however, the field doesn't update on selection of dropdown. Started looking into the documentation for the angucomplete directive as a possible alternative. 
+#Week 8: 
+Started working on autocomplete. Started looking into GBIF's search API and JQuery UI's autocomplete library. 
+#Week 7: 
+Worked with Roy on adding a new search field for filtering by location, most probably at the country level. This is the most precise bounding area that is common to all the databases we're currently looking at. 
+#Week 6:
+Integrated some of the databases with the front end.  
 #Week 5:
 Interdependence and coupling between  database specific retrieval functions and front end table population became too high, so we decided to start from scratch. Built a simple search module, with empty placeholder retrieval functions for each database. Got rid of the extraneous CSS and Bootstrap as well. 
 #Week 4: 
