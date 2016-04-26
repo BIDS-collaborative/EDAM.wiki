@@ -1,6 +1,6 @@
 BIDS 4/26 12-1 
 
-### Results
+### Wrap-up
 - search for species across databases
 - search by location criteria
 - extract name and taxonomy data
