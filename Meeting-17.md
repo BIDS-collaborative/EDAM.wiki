@@ -8,7 +8,7 @@ BIDS 4/26 12-1
 
 ### Presentation
 - [Presentation Slides](https://docs.google.com/presentation/d/1jaTIYnbW9KH-zFkg_kuaspAnMZJr2F8bJvNNB8Vopnw/edit?usp=sharing)
-- BIDS Monday 5/2 2pm
+- 210 South Hall Monday 5/2 3pm
 
 ### Feedback
 - expectations of project
