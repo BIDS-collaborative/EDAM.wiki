@@ -24,7 +24,7 @@
   * [[Meeting 15 (4/12) | Meeting 15]]
   * [[Meeting 16 (4/19) | Meeting 16]]
   * [[Meeting 17 (4/26) | Meeting 17]]
-  * [[Discussion (6/16) | Meeting_Discussion_16_Jun]]
+  * [[Discussion (6/16) | Meeting_Summer_16_Jun]]
 * Weekly Report
   * [[Roy]]
   * [[Numfah]]
