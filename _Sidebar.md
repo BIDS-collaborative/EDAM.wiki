@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Information List]]
+* [[Getting Started with the Web App]]
 * [[Proposal]]
   * [[Researcher Use Cases]]
   * [[Funder Use Cases]]
