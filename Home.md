@@ -9,7 +9,7 @@ Please feel free to add pages, make updates and correct stuff. All pages are und
 [Issues/Action items](../issues)
 
 
-###Contributors
+### Contributors
 
  name | github handle | nano-bio 
  --- | --- | ---
@@ -25,7 +25,7 @@ Carlo Liquido | @koalaboy808 | Graduate student in School of Information
 Jong-kai Yang | @GitOnion | Graduate student at School of Information
 Tong Zhang | @tongzhang1995 | junior studying Industrial Engineering and Operation Research
 
-###Island Ecostation Candidates
+### Island Ecostation Candidates
 
  location | institution | contacts
  --- | --- | ---
