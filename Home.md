@@ -14,7 +14,8 @@ Please feel free to add pages, make updates and correct stuff. All pages are und
  name | github handle | nano-bio 
  --- | --- | ---
 Jorrit Poelen | @jhpoelen | freelance software engineer building open tools for open data 
-Jonathan Wang | @jonathanwang017 | junior studying CS / Stats 
+Jonathan Wang | @jonathanwang017 | Advisor; grad student at Rice University 
+Justin Mi | @justinmi | Sophomore studying EECS
 Nisreen Hejab| @nhejab | Ph.D student in Biophysics/Structural Biology
 Vedant Saran | @vedants | Freshman studying EE/CS
 Jong Ha Lee | @leyldy | Sophomore studying Stats/Econ
