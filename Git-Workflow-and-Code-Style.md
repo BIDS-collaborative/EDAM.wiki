@@ -53,11 +53,11 @@ Every time you push to the `remote` (that is, the GitHub repository), [Travis CI
 This continuous integration service creates a sandboxed environment, clones the repository you just pushed, installs the necessary dependencies, and runs the `all` target in a top-level `Makefile`.
 This `Makefile` has two main targets:
   * `lint`: uses `pylint` with the `pylint_django` plugin to evaluate your code's style
-  * `test`: runs unit tests in `malasakit-django/pcari/test*.py`
+  * `test`: runs unit tests in `app/{app_name}/test*.py`
 
 To pass the build, all commands in both targets must return nonzero exit codes.
 As of this writing, this means that the linter must score the code a `10.00/10`, and all of the unit tests pass.
-You can view the log of a build on [the Travis CI page for this repository](https://travis-ci.org/BerkeleyAutomation/malasakit-v1).
+You can view the log of a build on [the Travis CI page for this repository](https://travis-ci.org/BIDS-collaborative/EDAM).
 
 Because of its sandboxed nature, Travis CI needs to build and install all dependencies every build, which can take several minutes.
 Ideally, you would run `make all` locally before pushing a commit to the `remote` to avoid this wait.
