@@ -2,7 +2,7 @@ Welcome to the EDAM wiki!
 
 Please feel free to add pages, make updates and correct stuff. All pages are under version control, so no information is lost!
 
-[[Getting Started]]
+[[Getting Started with the Web App]]
 
 [[Meeting Notes]]
 
