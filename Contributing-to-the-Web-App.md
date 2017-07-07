@@ -1,5 +1,5 @@
 ## Conventions
-The app follows the [PEP 8](https://www.python.org/dev/peps/pep-0008/) style guide, which is the one that Python officially endorse. `pylint` itself checks for compliance with `PEP 8`, so running `pylint` over your code can check for any style differences.
+The app follows the [PEP 8](https://www.python.org/dev/peps/pep-0008/) style guide, which is the one that Python officially endorse. `pylint` itself checks for compliance with `PEP 8`, so running `pylint` over your code can check for any style differences. If you use Sublime as your text editor, [`SublimeLinter`](http://sublimelinter.readthedocs.io/en/latest/) is a neat plugin that highlights any style issues in your code. Then, you can install the [PEP 8 plugin](https://github.com/SublimeLinter/SublimeLinter-pep8) for `SublimeLinter`. 
 
 Avoid tracking data files--add them to `.gitignore`.
 The reason for this policy is to avoid very noisy diffs, which can occur even if the change is minor. (For instance, updating a single entry in a very long one-line JSON dump.)
