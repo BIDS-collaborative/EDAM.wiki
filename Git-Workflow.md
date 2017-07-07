@@ -1,8 +1,49 @@
-## Conventions
+# Conventions
 The app follows the [PEP 8](https://www.python.org/dev/peps/pep-0008/) style guide, which is the one that Python officially endorse. `pylint` itself checks for compliance with `PEP 8`, so running `pylint` over your code can check for any style differences. If you use Sublime as your text editor, [`SublimeLinter`](http://sublimelinter.readthedocs.io/en/latest/) is a neat plugin that highlights any style issues in your code. Then, you can install the [PEP 8 plugin](https://github.com/SublimeLinter/SublimeLinter-pep8) for `SublimeLinter`. 
 
 Avoid tracking data files--add them to `.gitignore`.
 The reason for this policy is to avoid very noisy diffs, which can occur even if the change is minor. (For instance, updating a single entry in a very long one-line JSON dump.)
+
+# Branching Workflow
+Our branching practices will be based off of [this guide](http://nvie.com/posts/a-successful-git-branching-model/). The basic idea can be summarized through this image:
+
+![Our Git Branching Workflow](http://nvie.com/img/git-model@2x.png)
+
+In summary: 
+* The `master` branch contains code that is production-ready--i.e. we can push the code onto the prod server with confidence that it is tested and bug-free
+* We do not have a `release` branch
+* The `dev` branch contains the "state with the latest delivered development changes for the next release."
+    * Any merges or pull requests onto `master` can only come from the `dev` branch. 
+* We have multiple feature branches, which can be merged with each other and with `dev`. 
+
+
+To merge branch A into branch B, do the following:
+```
+$ git checkout B
+$ git pull origin B
+$ git checkout A
+$ git merge --no-ff B
+{fix conflicts}
+$ git push origin A
+```
+
+To create a new branch on the repository off of `dev`, do the following:
+```
+$ git checkout -b {branch_name} develop
+$ git push origin {branch_name}
+```
+
+# Setting Up Your Git Environment
+Whenever you do a new clone of our repository into a folder {repo_root}, perform the following:
+```
+$ cd {repo_root}
+$ git checkout {working_branch}
+$ git config user.name “{your_name}”
+$ git config user.email “{your_email_associated_with_github}”
+$ git config core.editor “{your_favorite_text_editor}”
+```
+
+The 3rd and 4th step ensure that your code is attributed to you and not somebody else
 
 ## Developing a New Feature
 Unlike other projects, there is no need to fork this repository so long as you have write access.
