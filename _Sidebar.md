@@ -1,6 +1,8 @@
 * [[Home]]
 * [[Information List]]
 * [[Getting Started with the Web App]]
+  * [[Git Workflow]]
+  * [[Code Style Guidelines]]
 * [[Proposal]]
   * [[Researcher Use Cases]]
   * [[Funder Use Cases]]
