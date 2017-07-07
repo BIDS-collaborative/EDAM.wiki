@@ -1,8 +1,7 @@
 ## Conventions
-Malasakit follows the [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html), which calls for running the `pylint` linter over source code.
-`pylint` itself checks for compliance with [PEP 8](https://www.python.org/dev/peps/pep-0008/), a style guide for standard Python code.
+The app follows the [PEP 8](https://www.python.org/dev/peps/pep-0008/) style guide, which is the one that Python officially endorse. `pylint` itself checks for compliance with `PEP 8`, so running `pylint` over your code can check for any style differences.
 
-Avoid tracking data files.
+Avoid tracking data files--add them to `.gitignore`.
 The reason for this policy is to avoid very noisy diffs, which can occur even if the change is minor. (For instance, updating a single entry in a very long one-line JSON dump.)
 
 ## Developing a New Feature
