@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Information List]]
 * [[Getting Started with the Web App]]
+  * [[Contributing to the Web App]]
   * [[Git Workflow]]
   * [[Code Style Guidelines]]
 * [[Proposal]]
