@@ -81,19 +81,11 @@ Make any necessary changes requested by the reviewer(s).
 
 Merging into `dev` is blocked until at least one reviewer has approved the pull request and the Travis build passes.
 Once the criteria for merging are met, use the "squash and merge" option instead of "create merge commit".
-This adds a single commit on `master` with your feature and keeps the `master` branch clean.
-Optionally, delete the development branch you were working on, to avoid clutter.
+This adds a single commit on `dev` with your feature and keeps the `dev` branch clean.
+Optionally, delete the feature branch you were working on, to avoid clutter.
 
-Ideally, each development branch implements one atomic (self-contained) feature--this makes reviewing a pull request easy, and allows others to receive your changes often without having to pull from another development branch.
+Ideally, each feature branch implements one atomic (self-contained) feature--this makes reviewing a pull request easy, and allows others to receive your changes often without having to pull from another development branch.
 
-Because of our procedure for checking pull requests, you can be assured that code in `master` is always working.
+Because of our procedure for checking pull requests, you can be assured that code in `dev` is always working.
 
-## Creating a Release and Versioning
-When the code is ready to be released to stakeholders, navigate to [the releases page](https://github.com/BerkeleyAutomation/malasakit-v1/releases) and use the "Draft a new release" button.
-The major release number should always be `v1`. (`v2` is explicitly reserved for versions of Malasakit that include an audio interface, such support for feature phones.)
-Check with the maintainers on the minor release number.
-Releases that add minor fixes to an existing release should use an incrementing patch number (for instance, `v1.25.1`, `v1.25.2`, etc. for patches to `v1.25`).
-Releases that are stable but require additional testing should have `-beta` appended to the tag.
-
-When a release is created, it will create `.zip` and `.tar.gz` files with the code on `master` at the time the release was created.
-This creates an archive of past versions of Malasakit.
+Once we have hit a milestone, Justin will merge the `dev` branch with the `master` branch and deploy the changes on the prod server. 
