@@ -47,4 +47,4 @@ $ python manage.py runserver
 to bring up a local development server, which will print out helpful debug information.
 Next, open up a web browser, navigate to `localhost:8000`. If everything worked, you should see a landing page.
 
-After you are finished with this Getting Started guide, check out our [[Git Workflow and Coding Conventions]]
+After you are finished with this Getting Started guide, check out our [[Git Workflow and Code Style]]
