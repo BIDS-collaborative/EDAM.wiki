@@ -1,4 +1,4 @@
-The web app is written in [Django](https://www.djangoproject.com/). The root project folder is `app/`.
+The web app is written in [Django](https://www.djangoproject.com/). The root project folder is `app/`. After you are finished with this Getting Started guide, check out our [[Git Workflow and Code Style]]
 
 # Getting Started
 1. Clone the repository
@@ -47,4 +47,3 @@ $ python manage.py runserver
 to bring up a local development server, which will print out helpful debug information.
 Next, open up a web browser, navigate to `localhost:8000`. If everything worked, you should see a landing page.
 
-After you are finished with this Getting Started guide, check out our [[Git Workflow and Code Style]]
