@@ -6,7 +6,7 @@
 * [[Getting Started with the Web App]]
   * [[Git Workflow and Code Style]]
 
-Project Info
+###### Project Info
 
 * [[Proposal]]
   * [[Researcher Use Cases]]
