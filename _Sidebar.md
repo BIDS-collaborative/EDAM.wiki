@@ -1,5 +1,4 @@
 * [[Home]]
-* [[Information List]]
 
 ###### Web App
 
@@ -8,6 +7,7 @@
 
 ###### Project Info
 
+* [[Information List]]
 * [[Proposal]]
   * [[Researcher Use Cases]]
   * [[Funder Use Cases]]
