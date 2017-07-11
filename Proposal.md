@@ -2,22 +2,22 @@
 [link](http://bigideas.berkeley.edu/rules/) to pre-proposal requirements  
 [link](https://prezi.com/zdksw9qfz2lt/2014-2015-big-ideasberkeley-pre-proposal-writing-workshop/?utm_campaign=share&utm_medium=copy) to writing workshop presentation  
 
-###Ecostations Data Access Monitor (EDAM) Proposal
+### Ecostations Data Access Monitor (EDAM) Proposal
 
-####Problem Statement
+#### Problem Statement
 --- please contact Jorrit ---
 
-####Existing Solutions
+#### Existing Solutions
 Information on species distribution in space is essential for effective management of biodiversity and ecosystems and in addressing ecological and evolutionary questions. There currently exists several databases of species biodiversity information. However, these are disjointed and inconsistent, and do not provide a definitive information base. Recent studies have shown that gaps in digital accessible information (DAI) on species distributions hinders the efforts of ecosystem and biodiversity services to protect and conserve endangered species [1]. Outside of a few regions, DAI on point occurrences provide a very limited and biased inventory of species. Achieving international targets on biodiversity knowledge requires that information gaps be identified. Multi-model inference shows that completeness is limited by distance to researchers, locally available research funding and the ability and willingness to participate in data sharing networks. The EDAM project aims to build a platform that compresses data, enabling data sharing to enable a wholesome, side-by-side data comparison of ecosystems. These aims would be achieved by automating data processing algorithms to compile species lists and associated food webs for participating ecostations, estimating the completeness of the lists and webs, calculating similarity of the lists and webs and creating a web accessible visualization tool that allows comparison.
 
-####Proposed Innovation
+#### Proposed Innovation
 As large biodiversity collections and environmental data are accessible online, global research communities have an unprecedented access to datasets. Now that methods are within reach to combine and process biodiversity data at global scales, institutions can start to re-examine existing data to coordinate data collection efforts, evolve data sharing strategies and discover methods to efficiently sustain ecosystems. A first step toward integrating the data is to provide a side-by-side comparison of existing data associated with active ecostation communities to stimulate knowledge sharing and collaboration.  
 
 --- please contact Jorrit --- 
 
 Ecostation biodiversity data summaries are derived from openly available biodiversity data repositories (e.g. GBIF, iDigBio, GloBI). Initially only species lists and associated food webs are compiled for participating ecostations using automated data processing algorithms. For each ecostation, the completeness of the lists and webs are estimated. Also, the similarity of the lists and webs are calculated across the spatially separated island ecosystems to highlight ecological likeness. With EDAM, spatially and institutionally disjointed projects now have a data-driven method to see how much ecological data is available for specific spatio-taxonomic spaces. We hope that comparing available ecological data across ecostations will help stimulate collaboration between scientists, technologists, educators, local governments and research foundations to help better understand and sustain ecosystems around us.
 
-####Team Bios
+#### Team Bios
 * Jonathan Wang - Jonathan is a junior undergraduate student studying computer science and statistics. He has experience with data analysis and developing web apps. In the scope of this project, Jonathan is helping to clean and model the data as well as integrating our research into a web app to present our findings.
 
 * Nisreen Hejab - Nisreen is a graduate student at the Comparative Biochemistry program. She focuses on 3D atomic modeling of proteins and pharmaceutical ligands. She has experience with data collection, processing and modeling. 
@@ -32,7 +32,7 @@ Ecostation biodiversity data summaries are derived from openly available biodive
 
 * Jorrit Poelen - Jorrit is a freelance software engineer based in Oakland, California with 15+ years of experience in academia, industry and startup environments. He was awarded an Encyclopedia of Life Rubenstein Fellowship, created Global Biotic Interactions, published a paper in Ecological Informatics, and has ongoing collaborations spanning many non-profit and academic organizations (e.g. Manylabs, Encyclopedia of Life, rOpenSci, iNaturalist, Texas A&M). Jorrit is a mentor/advisor for the EDAM project.
 
-####References
+#### References
  1. National Research Council: Convergence : Facilitating Transdisciplinary Integration of Life Sciences,Physical Sciences , Engineering , and Beyond. 2014.  
  2. Mace G: Ecology must evolve. Nature 2013, 503:191–2.  
  3. Karr JR, Sanghvi JC, Macklin DN, Gutschow M V, Jacobs JM, Bolival B, Assad-Garcia N, Glass JI, Covert MW: A whole-cell computational model predicts phenotype from genotype. Cell 2012, 150:389–401.  
