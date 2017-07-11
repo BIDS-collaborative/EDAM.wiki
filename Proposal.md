@@ -18,17 +18,17 @@ As large biodiversity collections and environmental data are accessible online, 
 Ecostation biodiversity data summaries are derived from openly available biodiversity data repositories (e.g. GBIF, iDigBio, GloBI). Initially only species lists and associated food webs are compiled for participating ecostations using automated data processing algorithms. For each ecostation, the completeness of the lists and webs are estimated. Also, the similarity of the lists and webs are calculated across the spatially separated island ecosystems to highlight ecological likeness. With EDAM, spatially and institutionally disjointed projects now have a data-driven method to see how much ecological data is available for specific spatio-taxonomic spaces. We hope that comparing available ecological data across ecostations will help stimulate collaboration between scientists, technologists, educators, local governments and research foundations to help better understand and sustain ecosystems around us.
 
 #### Current and Past Contributors
-* Jonathan Wang - Jonathan is a junior undergraduate student studying computer science and statistics. He has experience with data analysis and developing web apps. In the scope of this project, Jonathan is helping to clean and model the data as well as integrating our research into a web app to present our findings.
+* Jonathan Wang - Jonathan is a graduate student studying computer science and statistics. He has experience with data analysis and developing web apps. In the scope of this project, Jonathan is helping to clean and model the data as well as integrating our research into a web app to present our findings.
 
-* Brian Lin - Brian Lin is a junior undergraduate student studying Computer Science and Statistics with an interest in Economics. He is mainly interested in applying machine learning and data science to solving real life problems.
+* Brian Lin - Brian Lin is a senior undergraduate student studying Computer Science and Statistics with an interest in Economics. He is mainly interested in applying machine learning and data science to solving real life problems.
 
 * Lavanya Harinarayan - Lavanya Harinarayan is a senior undergraduate student studying Computer Science. She is interested in exploring the various applications of machine learning and artificial intelligence, especially in the field of security.
 
-* Jack Ye - Jack Ye is a junior undergraduate student studying Computer Science and Statistics. Apart from BIDS, he is currently working in the Berkeley ICSI multimedia team for research about music information retrieval.
+* Jack Ye - Jack Ye is a senior undergraduate student studying Computer Science and Statistics. Apart from BIDS, he is currently working in the Berkeley ICSI multimedia team for research about music information retrieval.
 
-* Caleb Siu - Caleb Siu is a sophomore undergraduate student studying Computer Science and Economics. In addition, he is the Director of Finance for Society of Asian Americans and Engineers at Berkeley and part of a college ministry.
+* Caleb Siu - Caleb Siu is a junior undergraduate student studying Computer Science and Economics. In addition, he is the Director of Finance for Society of Asian Americans and Engineers at Berkeley and part of a college ministry.
 
-* Jusitn Mi - Justin Mi is a freshman undergraduate student studying Electrical Engineering and Computer Sciences. Outside of BIDS, Justin is involved in Berkeley’s AUTOLAB.
+* Jusitn Mi - Justin Mi is a sophomore undergraduate student studying Electrical Engineering and Computer Sciences. Outside of BIDS, Justin is involved in Berkeley’s AUTOLAB.
 
 * Nisreen Hejab - Nisreen is a graduate student at the Comparative Biochemistry program. She focuses on 3D atomic modeling of proteins and pharmaceutical ligands. She has experience with data collection, processing, and modeling. 
 
