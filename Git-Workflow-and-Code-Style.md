@@ -57,6 +57,10 @@ This `Makefile` has two main targets:
   * `lint`: uses `pylint` with the `pylint_django` plugin to evaluate your code's style
   * `test`: runs unit tests in `app/{app_name}/test*.py`
 
+When you feel like a Python file passes all of PyLint's tests, add it to the space-separated `LINT_TARGETS` list in the Makefile. 
+
+Right now, we have no tests, but that will change in the future. 
+
 To pass the build, all commands in both targets must return nonzero exit codes.
 As of this writing, this means that the linter must score the code a `10.00/10`, and all of the unit tests pass.
 You can view the log of a build on [the Travis CI page for this repository](https://travis-ci.org/BIDS-collaborative/EDAM).
