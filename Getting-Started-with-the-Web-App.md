@@ -3,7 +3,7 @@ The web app is written in [Django](https://www.djangoproject.com/). The root pro
 # Getting Started
 1. Clone the repository
 ```
-$ git clone https://github.com/BerkeleyAutomation/malasakit-v1.git
+$ git clone https://github.com/BIDS-collaborative/EDAM.git
 ``` 
 2. Create a virtual environment for the app so you can have a compartmentalized, isolated set of dependencies for the project. This makes managing dependencies across multiple contributors easier. 
     1. Popular choices include [virtualenv](https://virtualenv.pypa.io/en/stable/) or [Conda](https://conda.io/docs/intro.html)
